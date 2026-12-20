@@ -11,6 +11,7 @@ try{
   const app=validateApp(JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(raw)));
   console.log(app.name+'  ·  '+app.id+'  ·  '+app.icon+' / '+app.theme);
   console.log(app.description);
+  console.log('Directory listing · '+(app.listing??'app'));
   for(const id of app.metrics)console.log('  ◇  '+metrics[id]);
   console.log('Default priority · '+(app.priority??0));
   for(const id of app.actions){

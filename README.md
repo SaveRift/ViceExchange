@@ -23,9 +23,9 @@ Prefer a terminal? Run `node tools/preview.mjs vice.app.json`. To make an assist
 
 1. Copy [Road Trip](Demo/road-trip/vice.app.json) into the root of your own public GitHub repository as `vice.app.json`. Give it a distinctive name and address.
 2. In Vice Exchange, open **Settings → Developer Mode**. Enter `owner/repository` and select **Inspect app**.
-3. Check the source, revision, requested fields and actions. Keep the detected icon or select one. Confirm the address and choose **Install on this device**.
+3. Check the source, revision, requested fields and actions. Choose **Apps**, **Websites** or **Both** under **Show in**. Keep the detected icon or select one. Confirm the address and choose **Install on this device**.
 4. Open **Settings → Developer Mode → App load order** to change permissions and drag preferred apps to the top. Shared edits go to the first permitted app.
-5. Find it under **All apps → Community apps**. An available action opens a review. Choosing **Stage change** adds it to **Your changes**. Sending remains a separate player action.
+5. Open **All apps** and look in the app grid or under **Websites**. Search by name or address. An available action opens a review. Choosing **Stage change** adds it to **Your changes**. Sending remains a separate player action.
 
 The copy on your device stays at the inspected revision. Remove and reinstall it to review an update. Turning off Developer Mode hides installed apps. See [permissions and troubleshooting](Docs/manifest.md).
 
@@ -33,7 +33,7 @@ The copy on your device stays at the inspected revision. Remove and reinstall it
 
 | Folder | What you can work on |
 | --- | --- |
-| [Apps](Apps/) | Garage, Face Swap, Health, Map, Mods, Progress, Trophies, Repairs and Guide |
+| [Apps](Apps/) | Garage, FaceSwap, Health, Map, Mods, Progress, Trophies, Repairs and Guide |
 | [Websites](Websites/) | Port Leonida Exchange, Lock & Stock, Night Deposit, Sahara Supplies and After Hours |
 | [Demo](Demo/) | A working example and browser playground |
 | [Docs](Docs/) | App format, contribution map and MCP setup |

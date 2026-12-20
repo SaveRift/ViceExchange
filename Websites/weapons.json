@@ -2,9 +2,10 @@
   "id": "weapons",
   "label": "Weapons",
   "color": "#ffab58",
-  "description": "Armory, named variants, loadouts",
+  "description": "Browse firearms and rare named variants.",
   "title": "Lock & Stock",
   "domain": "locksnstock.vice",
+  "listing": "website",
   "keywords": "gun ammo attachments loadout armory named 3d viewer models",
   "guide": [
     {

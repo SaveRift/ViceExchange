@@ -17,7 +17,7 @@ A community app is one UTF-8 file named `vice.app.json` at the root of the defau
 }
 ```
 
-Paste this into the [playground](../README.md#run-the-playground) to try a different app. The [SDK](../sdk/manifest.mjs) checks exactly eight required fields.
+Paste this into the [playground](../README.md#run-the-playground) to try a different app. The [SDK](../sdk/manifest.mjs) checks eight required fields in v1. Both versions accept the optional `listing` field.
 
 | Field | Accepted values |
 | --- | --- |
@@ -26,9 +26,12 @@ Paste this into the [playground](../README.md#run-the-playground) to try a diffe
 | `name` | Plain text up to 32 UTF-16 code units |
 | `description` | Plain text up to 160 UTF-16 code units |
 | `icon` | `car`, `heart`, `map`, `tools`, `bolt`, `globe`, `gauge`, `star` |
+| `listing` | Optional. `app` appears in the icon grid, `website` in the website directory, and `both` in both places. Defaults to `app`. |
 | `theme` | `coast`, `sunset`, `midnight` |
 | `metrics` | A list of unique labels from `chapter`, `progress`, `vehicles`, `funds` |
 | `actions` | A list of unique requests from the table below |
+
+For a site, Vice puts the name and the smaller `.vice` address on one line, with the description below. Keep the description to a short, useful sentence. Both entry points open the same installed revision and use the same permissions. Change **Show in** during inspection or later under **Settings → Developer Mode → App load order → Listing & permissions**. The local choice never changes the GitHub repository. Site addresses only navigate inside ViceNet.
 
 Trim surrounding whitespace. Keep URLs, markup and control characters out of text. Unknown fields are rejected. One list can be empty. Include at least one metric or action. The order in each list is the display order.
 

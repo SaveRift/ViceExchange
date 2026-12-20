@@ -1,11 +1,13 @@
 # Work on a built-in app
 
-Start with [the directory](../index.mjs). Each JSON entry defines a stable launcher ID, label, accent, description, title, optional ViceNet address, search keywords and guide entries. An address routes inside ViceNet. It is never a network destination.
+Start with [the directory](../index.mjs). Each JSON entry defines a stable launcher ID, label, accent, description, title, optional ViceNet address, listing, search keywords and guide entries. An address routes inside ViceNet. It is never a network destination.
+
+Tools that players frequently open from home appear as both apps and sites. Port Leonida Exchange and Lock & Stock are storefronts and appear under Websites. They also have Black Market shortcuts. Stable IDs keep saved shortcuts intact. The same distinction is available to [sideloaded programs](manifest.md).
 
 | Player destination | Directory entry | Useful companion |
 | --- | --- | --- |
 | Garage | [garage](../Apps/garage.json) | [Default slot, paint palette and plate formatting](../Apps/slots.mjs) |
-| Face Swap | [faces](../Apps/faces.json) | [Salon preview](../Websites/salon.mjs) |
+| FaceSwap | [faces](../Apps/faces.json) | [Salon preview](../Websites/salon.mjs) |
 | Health | [player](../Apps/player.json) | [Panel filters](../Apps/panels.mjs) |
 | Map | [map](../Apps/map.json) | [Panel filters](../Apps/panels.mjs) |
 | Mods | [modifications](../Apps/modifications.json) | [Panel filters](../Apps/panels.mjs) |

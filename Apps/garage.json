@@ -2,9 +2,10 @@
   "id": "garage",
   "label": "Garage",
   "color": "#7cdcff",
-  "description": "Manage, swap and customize vehicles",
+  "description": "See what’s parked and where your next ride will fit.",
   "title": "Garage",
   "domain": "garage.vice",
+  "listing": "both",
   "keywords": "swap remove replace customize police livery paint trunk tires fuel service custom plates",
   "guide": [
     {

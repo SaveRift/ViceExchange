@@ -2,9 +2,10 @@
   "id": "vehicles",
   "label": "Vehicles",
   "color": "#ba9bff",
-  "description": "Standouts, stock, land, air, water",
+  "description": "Shop for a ride by land, sea or air.",
   "title": "Port Leonida Exchange",
   "domain": "portleonida.vice",
+  "listing": "website",
   "keywords": "scooter bros cars aircraft boats standouts dealer 3d viewer models",
   "guide": [
     {

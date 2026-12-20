@@ -1,5 +1,5 @@
 import {once} from 'node:events';
-import {capabilities, icons, metrics, themes, validateApp} from '../sdk/manifest.mjs';
+import {capabilities, icons, listings, metrics, themes, validateApp} from '../sdk/manifest.mjs';
 import {byPriority,compareApps,operations,requests,dependencies} from '../sdk/scopes.mjs';
 import sections from '../sdk/sections.json' with {type:'json'};
 import demo from '../Demo/road-trip/vice.app.json' with {type:'json'};
@@ -19,7 +19,7 @@ const manifest = {
     schema:{type:'integer', enum:[1,2]}, id:{type:'string', description:'A unique address ending in .vice'},
     name:{type:'string', maxLength:32}, description:{type:'string', maxLength:160},
     icon:{type:'string', enum:icons}, theme:{type:'string', enum:themes},
-    metrics:tokens(metrics), actions:tokens(capabilities),
+    metrics:tokens(metrics), actions:tokens(capabilities), listing:{type:'string',enum:listings,default:'app'},
     scopes:{type:'array', uniqueItems:true, items:{type:'string',enum:Object.values(operations).map(op=>op.scope)}},
     priority:{type:'integer',minimum:0,maximum:100},
   },
@@ -53,7 +53,7 @@ function call(name, args) {
   if (name === 'list_sections'||name === 'list_capabilities') {
     if (Object.keys(args).length) return text('This tool takes no arguments.', true);
     if(name==='list_sections')return text(JSON.stringify({sections,operations,dependencies}));
-    return text(JSON.stringify({schema:1, schemas:[1,2], actions:capabilities, metrics, icons, themes}));
+    return text(JSON.stringify({schema:1, schemas:[1,2], actions:capabilities, metrics, icons, themes, listings}));
   }
   if (Object.keys(args).some(key => key !== 'manifest')) return text('Pass only a manifest object.', true);
   let app;
@@ -67,6 +67,7 @@ function call(name, args) {
   return text([
     'Offline preview · ' + app.name + ' (' + app.id + ')',
     app.description,
+    'Directory listing · ' + (app.listing??'app'),
     'Icon · ' + app.icon + ' | Theme · ' + app.theme,
     'Metrics · ' + labels(app.metrics, metrics),
     'Actions · ' + labels(app.actions, capabilities),

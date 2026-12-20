@@ -73,6 +73,8 @@ section, dialog {
 .bar, .footer, .status { padding:10px 20px; min-height:59px; font-size:14px }
 .bar { border-bottom:1px solid var(--line) }
 .bar :is(h2,label) { margin-right:auto }
+.bar label.listing { margin-right:0; color:var(--muted); font-size:14px }
+#listing { font:inherit; padding:8px; background:#0b1724; color:white; border:1px solid #41576b; border-radius:8px }
 label { font-family:ui-monospace,Consolas,monospace }
 label span { color:var(--mint) }
 .bar button, .footer button { font-size:13px; padding:8px 11px }

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {spawnSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import app from '../Demo/road-trip/vice.app.json' with {type:'json'};
-import {capabilities, icons, metrics, themes} from '../sdk/manifest.mjs';
+import {capabilities, icons, listings, metrics, themes} from '../sdk/manifest.mjs';
 
 const script = fileURLToPath(new URL('../tools/mcp.mjs', import.meta.url));
 const rpc = (id, method, params) => ({jsonrpc:'2.0', id, method, params});
@@ -32,7 +32,7 @@ test('stdio supports discovery and stateless requests with version and capabilit
   assert.equal(list.result.resultType, 'complete');
   assert.deepEqual(list.result.tools.map(t => t.name), ['list_capabilities','list_sections','check_conflicts','validate_app','preview_app']);
   assert.ok(list.result.tools.every(t => t.annotations.readOnlyHint && !t.annotations.openWorldHint));
-  assert.deepEqual(JSON.parse(catalog.result.content[0].text), {schema:1, schemas:[1,2], actions:capabilities, metrics, icons, themes});
+  assert.deepEqual(JSON.parse(catalog.result.content[0].text), {schema:1, schemas:[1,2], actions:capabilities, metrics, icons, themes, listings});
   assert.equal(unsupported.error.code, -32022);
   assert.deepEqual(unsupported.error.data.supported, info.result.supportedVersions);
   assert.equal(missing.error.code, -32602);

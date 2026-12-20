@@ -2,9 +2,10 @@
   "id": "player",
   "label": "Health",
   "color": "#ff81b1",
-  "description": "Health, armour, skills, relationship",
+  "description": "Check your vitals, armour and relationship status.",
   "title": "Pulse",
   "domain": "pulse.vice",
+  "listing": "both",
   "keywords": "player armour armor muscle health weight focus strength stamina cardio gym stats",
   "guide": [
     {

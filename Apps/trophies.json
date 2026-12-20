@@ -2,9 +2,10 @@
   "id": "trophies",
   "label": "Trophies",
   "color": "#ffce83",
-  "description": "Achievements, milestones, awards",
+  "description": "Track your next trophy and what it takes to earn it.",
   "title": "The Laurels",
   "domain": "laurels.vice",
+  "listing": "both",
   "keywords": "",
   "guide": [
     {

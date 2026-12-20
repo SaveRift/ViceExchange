@@ -2,9 +2,10 @@
   "id": "map",
   "label": "Map",
   "color": "#71e5e9",
-  "description": "Locations, route planning and fog of war",
+  "description": "Find local spots, drop a pin and check map coverage.",
   "title": "Waypoint",
   "domain": "waypoint.vice",
+  "listing": "both",
   "keywords": "stunts properties landmarks fog collectibles teleport location gps coordinates travel",
   "guide": [
     {

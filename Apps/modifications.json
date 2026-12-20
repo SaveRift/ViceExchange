@@ -2,9 +2,10 @@
   "id": "modifications",
   "label": "Mods",
   "color": "#9cd6ff",
-  "description": "Shortcuts, packs, world settings",
+  "description": "Stage several upgrades in one stop.",
   "title": "Switchboard",
   "domain": "switchboard.vice",
+  "listing": "both",
   "keywords": "world time packs ability",
   "guide": [
     {

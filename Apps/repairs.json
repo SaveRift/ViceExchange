@@ -2,9 +2,10 @@
   "id": "repairs",
   "label": "Repairs",
   "color": "#ff9494",
-  "description": "Bank repair, rewards, story recovery",
+  "description": "Check the shared bank for balance issues.",
   "title": "Fix Line",
   "domain": "fixline.vice",
+  "listing": "both",
   "keywords": "recovery ledger story call fix rewards",
   "guide": [
     {

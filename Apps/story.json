@@ -2,9 +2,10 @@
   "id": "story",
   "label": "Progress",
   "color": "#bab9ff",
-  "description": "Missions, activities, compendium",
+  "description": "Catch up on your chapter and story progress.",
   "title": "The Record",
   "domain": "record.vice",
+  "listing": "both",
   "keywords": "mission progress races range medals animals",
   "guide": [
     {

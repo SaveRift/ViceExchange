@@ -19,7 +19,7 @@ A player can install two different roadside assistance apps. Both might refuel v
 }
 ```
 
-The [validator](../sdk/manifest.mjs) accepts the original eight v1 fields for existing apps. Version 2 adds both `scopes` and `priority`. Use one distinct scope per requested action and an integer priority of 0–100. A display-only app has empty actions and scopes. The host derives v1 scopes from the same operation table and assigns priority 0. Metrics are displayed by Vice. App code never receives the values.
+The [validator](../sdk/manifest.mjs) accepts the original eight v1 fields for existing apps. Either version may declare a [directory listing](manifest.md). Choosing a website or an icon changes only its presentation. Version 2 adds both `scopes` and `priority`. Use one distinct scope per requested action and an integer priority of 0–100. A display-only app has empty actions and scopes. The host derives v1 scopes from the same operation table and assigns priority 0. Metrics are displayed by Vice. App code never receives the values.
 
 | Action | Required scope | Native target | Additional review |
 | --- | --- | --- | --- |
@@ -54,6 +54,6 @@ console.log(impact(preview, outfit)); // related, check fit
 console.log(impact(preview, {...outfit, actor:'Jason'})); // null
 ```
 
-Exact targets and parent paths overlap. Separate actors or distinct slots of the same kind are independent. Changing a model can affect every outfit for that actor. Related edits prompt review without silently dropping either choice. In linked saves a face swap remains a fitting preview. No custom app has model swap, wardrobe, position, raw save, account, send or export access.
+Exact targets and parent paths overlap. Separate actors or distinct slots of the same kind are independent. Changing a model can affect every outfit for that actor. Related edits prompt review without silently dropping either choice. In linked saves a FaceSwap remains a fitting preview. No custom app has model swap, wardrobe, position, raw save, account, send or export access.
 
 A newly discovered field starts as documentation. To propose a new operation, identify every touched target and dependent field, affected character or record, evidence for stability, supported platforms, review wording, refusal conditions and tests proving other records remain intact. A warning alone cannot make an unsafe write eligible.

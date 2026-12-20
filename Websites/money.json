@@ -2,9 +2,10 @@
   "id": "money",
   "label": "Finances",
   "color": "#5af2bc",
-  "description": "Cash, wallets, bank",
+  "description": "Check both wallets and your shared bank balance.",
   "title": "Night Deposit",
   "domain": "nightdeposit.vice",
+  "listing": "both",
   "keywords": "buckme bank cash transfer savings deposits wallets",
   "guide": [
     {

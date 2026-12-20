@@ -1,4 +1,4 @@
-import {capabilities, icons, maxBytes, metrics, themes, validateApp} from '../sdk/manifest.mjs';
+import {capabilities, icons, listings, maxBytes, metrics, themes, validateApp} from '../sdk/manifest.mjs';
 
 import {operations} from '../sdk/scopes.mjs';
 const get = id => document.getElementById(id);
@@ -24,7 +24,7 @@ function field(list, label, value) {
   row.append(term, detail);
   list.append(row);
 }
-for (const [key, items] of Object.entries({actions:Object.keys(capabilities), metrics:Object.keys(metrics), icon:icons, theme:themes})) {
+for (const [key, items] of Object.entries({actions:Object.keys(capabilities), metrics:Object.keys(metrics), icon:icons, theme:themes, listing:listings})) {
   field(get('options'), key, items.join(', '));
 }
 
@@ -98,7 +98,9 @@ function update() {
   get('empty').hidden = !!app;
   const preview = get('app');
   preview.hidden = !app;
+  get('listing').disabled = !app;
   if (!app) return;
+  get('listing').value = app.listing ?? 'app';
   preview.dataset.theme = app.theme;
   get('symbol').setAttribute('href', '#' + app.icon);
   for (const id of ['name','description']) get(id).textContent = app[id];
@@ -109,6 +111,11 @@ function update() {
   showActions();
 }
 
+get('listing').onchange = event => {
+  if (!app) return;
+  source.value = JSON.stringify({...app, listing:event.target.value}, null, 2);
+  update();
+};
 source.oninput = update;
 get('restore').onclick = () => {
   source.value = example;

@@ -2,9 +2,10 @@
   "id": "collectibles",
   "label": "Supplies",
   "color": "#ffbf24",
-  "description": "Inventory, tools, valuables and pocket items",
+  "description": "Restock medicine, tools and ammunition.",
   "title": "Sahara Supplies",
   "domain": "sahara.vice",
+  "listing": "both",
   "keywords": "sahara inventory pocket items lost property first aid supplies valuables kits backpack",
   "guide": [
     {

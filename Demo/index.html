@@ -42,7 +42,10 @@
         <div class="status"><span id="status" role="status">Loading example…</span><small id="size"></small></div>
       </section>
       <section class="preview" aria-labelledby="preview-heading">
-        <div class="bar"><h2 id="preview-heading">App preview</h2><small>Sample data</small></div>
+        <div class="bar"><h2 id="preview-heading">Preview</h2>
+          <label class="listing">Show in <select id="listing" disabled>
+            <option value="app">Apps</option><option value="website">Websites</option><option value="both">Both</option>
+          </select></label></div>
         <p id="empty">Waiting for a valid manifest.</p>
         <div id="app" hidden>
           <svg class="coast" viewBox="0 0 500 145" preserveAspectRatio="xMidYMid slice" aria-hidden="true">

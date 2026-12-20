@@ -2,9 +2,10 @@
   "id": "guide",
   "label": "Guide",
   "color": "#8ff2fe",
-  "description": "Index of tools, capabilities and planned features",
+  "description": "Find the right tool for your next edit.",
   "title": "Field Guide",
   "domain": "guide.vice",
+  "listing": "both",
   "keywords": "",
   "guide": [
     {

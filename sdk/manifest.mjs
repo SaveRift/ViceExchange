@@ -8,9 +8,10 @@ export const capabilities=Object.freeze({
 export const metrics=Object.freeze({chapter:'Chapter',progress:'Story completion',vehicles:'Vehicles',funds:'Total funds'});
 export const icons=Object.freeze(['car','heart','map','tools','bolt','globe','gauge','star']);
 export const themes=Object.freeze(['coast','sunset','midnight']);
+export const listings=Object.freeze(['app','website','both']);
 export const maxBytes=16384;
 const fields=['schema','id','name','icon','theme','description','metrics','actions'];
-const reserved=new Set('admin settings security xbox psn ps5 playstation microsoft login saverift vice viceexchange browser launcher home news vault store appstore developer community support kofi github garage portleonida locksnstock afterhours nightdeposit private wire account credits exchange health pulse waypoint record repairs fixline guide trophies market utilities all apps updates send import save'.split(' '));
+const reserved=new Set('admin settings security xbox psn ps5 playstation microsoft login saverift vice viceexchange browser launcher home news vault store appstore developer community support kofi github garage faceswap portleonida locksnstock afterhours nightdeposit private wire account credits exchange health pulse waypoint record repairs fixline guide trophies market utilities all apps updates send import save'.split(' '));
 export function validId(id){
   return typeof id==='string'&&/^[a-z0-9][a-z0-9-]{1,30}[a-z0-9]\.vice$/.test(id)&&!reserved.has(id.slice(0,-5).replaceAll('-',''));
 }
@@ -22,7 +23,11 @@ function plain(value,max){
   return typeof value==='string'&&value.length>0&&value.length<=max&&value.trim()===value&&!/(?:[a-z][a-z\d+.-]*:|www\.)\S/i.test(value)&&!/[\p{Cc}\p{Cf}\p{Cs}\p{Zl}\p{Zp}<>]/u.test(value);
 }
 export function validateApp(data){
-  const expected=data?.schema===2?[...fields,'scopes','priority']:fields;
+  const expected=data?.schema===2?[...fields,'scopes','priority']:[...fields];
+  if(data&&Object.hasOwn(data,'listing')){
+    if(!listings.includes(data.listing))throw Error('Choose app, website or both for listing.');
+    expected.push('listing');
+  }
   if(!data||typeof data!=='object'||Array.isArray(data)||Object.getPrototypeOf(data)!==Object.prototype||
     Object.keys(data).length!==expected.length||expected.some(key=>!Object.hasOwn(data,key))||![1,2].includes(data.schema))
     throw Error('Use the exact Vice app v1 or v2 fields.');

@@ -1,10 +1,11 @@
 {
   "id": "faces",
-  "label": "Face Swap",
+  "label": "FaceSwap",
   "color": "#deff75",
-  "description": "Change a face or player model",
-  "title": "Double Take",
-  "domain": null,
+  "description": "Find discount plastic surgeons near you.",
+  "title": "FaceSwap",
+  "domain": "faceswap.vice",
+  "listing": "both",
   "keywords": "npc swap model swap hair faces appearance lucia jason player models",
   "guide": [
     {
@@ -28,7 +29,7 @@
         "Twist It",
         "Handoff"
       ],
-      "title": "Face swap",
+      "title": "FaceSwap",
       "detail": "Choose available appearance parts for Lucia or Jason. Conflicting barber changes need separate review."
     },
     {

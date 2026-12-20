@@ -2,9 +2,10 @@
   "id": "outfits",
   "label": "Wardrobe",
   "color": "#fc9ae6",
-  "description": "Looks, clothing, custom outfits",
+  "description": "Try on a new look before you hit the strip.",
   "title": "After Hours",
   "domain": "afterhours.vice",
+  "listing": "both",
   "keywords": "clothes barber tattoos looks 3d viewer clothing hair fashion rendered",
   "guide": [
     {
@@ -200,7 +201,7 @@
         "Vice"
       ],
       "title": "Character studio",
-      "detail": "Inspect current appearance choices and find links to the salon and Double Take."
+      "detail": "Inspect current appearance choices and find links to the salon and FaceSwap."
     }
   ]
 }
