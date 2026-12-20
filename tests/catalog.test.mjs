@@ -36,7 +36,8 @@ test('one directory entry per app and unique guide destinations',()=>{
 test('an installed app has only declared fields and supported requests',()=>{
   assert.deepEqual(validateApp(trip),demo);
   for(const listing of ['app','website','both'])assert.equal(validateApp({...demo,listing}).listing,listing);
-  for(const patch of [{listing:null},{listing:'folder'},{id:'faceswap.vice'},{script:'x'},{name:'<embed>'},{id:'settings.vice'},{theme:'http://localhost'},
+  for(const patch of [{listing:null},{listing:'folder'},{id:'faceswap.vice'},{id:'chatvpt.vice'},{id:'chat-vpt.vice'},
+    {script:'x'},{name:'<embed>'},{id:'settings.vice'},{theme:'http://localhost'},
     {metrics:['profile']},{actions:['send']},{actions:['health','health']},{metrics:[],actions:[]}])
     assert.throws(()=>validateApp({...demo,...patch}));
 });

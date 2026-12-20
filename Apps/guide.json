@@ -24,13 +24,14 @@
     {
       "id": "assistant",
       "target": null,
-      "status": "Roadmap",
+      "status": "Preview",
       "sources": [
         "Twist It",
-        "Handoff"
+        "Handoff",
+        "Vice"
       ],
-      "title": "Walkthrough and AI assistant",
-      "detail": "Guided setup, offline planning and Gemini integration are outside this preview. The guide works locally."
+      "title": "ChatVPT",
+      "detail": "Try the optional offline planner. Mention @Garage to find fuel options. Open the app to review any changes yourself."
     }
   ]
 }

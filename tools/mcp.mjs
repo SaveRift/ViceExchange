@@ -1,6 +1,7 @@
 import {once} from 'node:events';
 import {capabilities, icons, listings, metrics, themes, validateApp} from '../sdk/manifest.mjs';
-import {byPriority,compareApps,operations,requests,dependencies} from '../sdk/scopes.mjs';
+import {byPriority,compareApps,operations,requests,dependencies,impact} from '../sdk/scopes.mjs';
+import {official} from '../index.mjs';
 import sections from '../sdk/sections.json' with {type:'json'};
 import demo from '../Demo/road-trip/vice.app.json' with {type:'json'};
 import pkg from '../package.json' with {type:'json'};
@@ -12,20 +13,34 @@ const legacy = ['2025-11-25','2025-06-18','2025-03-26','2024-11-05'];
 const supportedVersions = [modern, ...legacy];
 const prefix = 'io.modelcontextprotocol/';
 const object = value => value !== null && typeof value === 'object' && !Array.isArray(value);
-const tokens = items => ({type:'array', uniqueItems:true, items:{type:'string', enum:Object.keys(items)}});
+const tokens = items => ({type:'array', uniqueItems:true, items:{type:'string', enum:items}});
+const scopes = Object.values(operations).map(op=>op.scope);
+const knownScopes = [...new Set([...scopes,...dependencies.flatMap(([a,b])=>[a,b])])];
 const manifest = {
   type:'object', additionalProperties:false, required:Object.keys(demo),
   properties:{
     schema:{type:'integer', enum:[1,2]}, id:{type:'string', description:'A unique address ending in .vice'},
     name:{type:'string', maxLength:32}, description:{type:'string', maxLength:160},
     icon:{type:'string', enum:icons}, theme:{type:'string', enum:themes},
-    metrics:tokens(metrics), actions:tokens(capabilities), listing:{type:'string',enum:listings,default:'app'},
-    scopes:{type:'array', uniqueItems:true, items:{type:'string',enum:Object.values(operations).map(op=>op.scope)}},
+    metrics:tokens(Object.keys(metrics)), actions:tokens(Object.keys(capabilities)), listing:{type:'string',enum:listings,default:'app'},
+    scopes:tokens(scopes),
     priority:{type:'integer',minimum:0,maximum:100},
   },
   if:{properties:{schema:{const:2}}},then:{required:['scopes','priority']},
   else:{not:{anyOf:[{required:['scopes']},{required:['priority']}] }},
 };
+const assistant = {
+  mention:{type:'string',pattern:'^@',maxLength:64,description:'Exact built-in @id, @label, @title or @address, e.g. @Garage.'},
+  action:{type:'string',enum:Object.keys(capabilities)},
+  sampleGrants:{...tokens(scopes),description:'Hypothetical permissions for the mentioned app only. Omit for unknown.'},
+  pendingScopes:{...tokens(knownScopes),description:'Hypothetical pending edits to check for overlap or side effects.'},
+};
+const directory = official.map(({id,label,title,domain,listing,guide})=>({
+  id,label,title,domain,listing,
+  mentions:[id,label,title,domain,domain?.split('.')[0]].filter(Boolean).map(alias=>'@'+alias.toLowerCase()),
+  actions:Object.keys(capabilities).filter(key=>operations[key].apps.some(name=>name===label || name===title)),
+  guide:guide.map(({id,title,status,target})=>({id,title,status,target:status==='Roadmap'?null:target})),
+}));
 function tool(name, description, properties, required = []) {
   return {name, description, inputSchema:{type:'object', properties, required, additionalProperties:false},
     annotations:{readOnlyHint:true, openWorldHint:false}};
@@ -37,10 +52,49 @@ const tools = [
     {manifests:{type:'array',minItems:1,maxItems:12,items:manifest}},['manifests']),
   tool('validate_app', 'Check one public Vice app manifest against the local SDK.', {manifest}, ['manifest']),
   tool('preview_app', 'Describe the app offline. Omit the manifest to preview Road Trip. No actions run.', {manifest}),
+  tool('plan_assistant', 'Find built-ins by @mention or SDK action. Guide topics are for navigation. Offline only, no edits or live permissions.', assistant),
 ];
 
 const text = (text, isError = false) => ({content:[{type:'text', text}], isError});
+function planAssistant(args) {
+  const {mention,action,sampleGrants,pendingScopes=[]} = args;
+  const validList = (items,allowed) => Array.isArray(items) && items.length<=allowed.length &&
+    new Set(items).size===items.length && items.every(value=>allowed.includes(value));
+  if (Object.keys(args).some(key=>!Object.hasOwn(assistant,key)) ||
+    (action!==undefined && !assistant.action.enum.includes(action)) || !validList(pendingScopes,knownScopes))
+    return text('Use a built-in mention, exact SDK action and known scope lists only.',true);
+  let apps = directory;
+  if (mention!==undefined) {
+    if (typeof mention!=='string' || mention.length>assistant.mention.maxLength) return text('Expected a built-in @mention.',true);
+    apps = directory.filter(app=>app.mentions.includes(mention.toLowerCase()));
+    if (apps.length!==1) return text('Choose one exact built-in @mention.',true);
+  }
+  if (sampleGrants!==undefined && (!mention || !validList(sampleGrants,requests(apps[0]))))
+    return text('Use only exact sample scopes belonging to one mentioned app.',true);
+  if (action) apps = apps.filter(app=>app.actions.includes(action));
+  if (!apps.length) return text('This app does not share that SDK action.',true);
+
+  function describe(key) {
+    const {scope,caution} = operations[key];
+    const related = [], conflicts = [];
+    for (const other of knownScopes) {
+      const issue = impact({scope},{scope:other});
+      if (issue?.kind==='related') related.push(other);
+      if (issue && pendingScopes.includes(other)) conflicts.push({scope:other,...issue});
+    }
+    return {key,label:capabilities[key],scope,caution,related,conflicts,
+      samplePermission:sampleGrants===undefined?'unknown':sampleGrants.includes(scope)?'granted':'denied'};
+  }
+  const plan = {mode:'offline',hostEligibility:'unknown',reviewRequired:true,
+    apps:apps.map(app=>({
+      id:app.id,label:app.label,title:app.title,domain:app.domain,listing:app.listing,
+      sdkActions:(action?[action]:app.actions).map(describe),
+      guide:mention && !action ? app.guide : undefined,
+    }))};
+  return {...text(JSON.stringify(plan)),structuredContent:plan};
+}
 function call(name, args) {
+  if (name==='plan_assistant') return planAssistant(args);
   if(name==='check_conflicts'){
     if(Object.keys(args).length!==1||!Array.isArray(args.manifests)||args.manifests.length<1||args.manifests.length>12)
       return text('Provide one to twelve manifests.',true);

@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {spawnSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import app from '../Demo/road-trip/vice.app.json' with {type:'json'};
+import {official} from '../index.mjs';
 import {capabilities, icons, listings, metrics, themes} from '../sdk/manifest.mjs';
 
 const script = fileURLToPath(new URL('../tools/mcp.mjs', import.meta.url));
@@ -30,12 +31,58 @@ test('stdio supports discovery and stateless requests with version and capabilit
   assert.deepEqual(info.result.capabilities, {tools:{}});
   assert.equal(list.id, 0);
   assert.equal(list.result.resultType, 'complete');
-  assert.deepEqual(list.result.tools.map(t => t.name), ['list_capabilities','list_sections','check_conflicts','validate_app','preview_app']);
+  assert.deepEqual(list.result.tools.map(t => t.name), ['list_capabilities','list_sections','check_conflicts','validate_app','preview_app','plan_assistant']);
   assert.ok(list.result.tools.every(t => t.annotations.readOnlyHint && !t.annotations.openWorldHint));
   assert.deepEqual(JSON.parse(catalog.result.content[0].text), {schema:1, schemas:[1,2], actions:capabilities, metrics, icons, themes, listings});
   assert.equal(unsupported.error.code, -32022);
   assert.deepEqual(unsupported.error.data.supported, info.result.supportedVersions);
   assert.equal(missing.error.code, -32602);
+});
+
+const plans = (...args) => exchange(...args.map((input,id)=>call(id,'plan_assistant',input))).map(row=>row.result);
+
+test('assistant matches built-in mentions and keeps guide previews separate from SDK actions',()=>{
+  const [all,faces,shop,address,health,map,fuel] = plans({}, {mention:'@FaceSwap'}, {mention:'@Port Leonida Exchange'},
+    {mention:'@portleonida.vice'}, {mention:'@Health'}, {mention:'@Map'}, {action:'refuelVehicles'}).map(result=>{
+    assert.deepEqual(result.structuredContent,JSON.parse(result.content[0].text));
+    assert.equal(result.structuredContent.hostEligibility,'unknown');
+    return result.structuredContent.apps;
+  });
+  assert.deepEqual(all.map(a=>a.id),official.map(a=>a.id));
+  assert.deepEqual(faces[0].sdkActions,[]);
+  assert.equal(faces[0].guide.find(g=>g.id==='model-swap').status,'Preview');
+  assert.deepEqual(shop,address);
+  assert.equal(shop[0].listing,'website');
+  assert.deepEqual(shop[0].sdkActions,[]);
+  assert.deepEqual(health[0].sdkActions.map(a=>a.key),['health','armour','relationship']);
+  assert.equal(health[0].guide.find(g=>g.id==='training').target,null);
+  assert.equal(map[0].sdkActions[0].key,'mapReveal');
+  assert.equal(map[0].sdkActions[0].samplePermission,'unknown');
+  assert.deepEqual(fuel.map(a=>a.id),['garage','modifications']);
+  assert.ok(fuel.every(a=>a.sdkActions.length===1 && a.sdkActions[0].key==='refuelVehicles'));
+});
+
+test('assistant models exact sample permissions and warns about related or duplicate edits',()=>{
+  const [garage,health] = plans(
+    {mention:'@Garage',action:'refuelVehicles',sampleGrants:['vehicles.records.fuel'],pendingScopes:['vehicles.customization']},
+    {mention:'@Pulse',action:'armour',sampleGrants:[],pendingScopes:['appearance.equipment.armour','world.fog.areas']}
+  ).map(r=>r.structuredContent.apps[0].sdkActions[0]);
+  assert.equal(garage.samplePermission,'granted');
+  assert.deepEqual(garage.related,['vehicles.placement','vehicles.customization']);
+  assert.equal(garage.conflicts[0].kind,'related');
+  assert.equal(health.samplePermission,'denied');
+  assert.match(health.caution,/vest/);
+  assert.deepEqual(health.conflicts.map(issue=>issue.kind),['overlap']);
+});
+
+test('assistant rejects untrusted inputs, unsupported actions and scope escalation without fallback or echo',()=>{
+  const results = plans({mention:'@Garage private-marker'}, {mention:'@road-trip.vice'}, {mention:'@FaceSwap',action:'health'},
+    {action:'send'}, {action:'__proto__'}, {sampleGrants:['player.vitals.health']},
+    {mention:'@Garage',sampleGrants:['player.vitals.health']}, {mention:'@Garage',sampleGrants:['vehicles']},
+    {pendingScopes:['*']}, {pendingScopes:['world.fog.areas','world.fog.areas']},
+    {mention:'@Garage',save:'private-marker'}, {token:'private-marker'}, {manifest:app});
+  assert.ok(results.every(r=>r.isError && !r.structuredContent));
+  assert.doesNotMatch(JSON.stringify(results),/private-marker/);
 });
 
 test('read-only scope tooling labels unknown sections and flags competing requests',()=>{

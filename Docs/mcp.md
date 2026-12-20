@@ -41,9 +41,31 @@ On Windows, forward slashes work in a JSON path such as `C:/Projects/ViceExchang
 
 The validation and preview tools check the manifest with the [public SDK](../sdk/manifest.mjs). A successful check confirms the local format and supported labels. It does not reserve the address, install the app or establish eligibility for any action in a particular save.
 
+## Plan a ChatVPT request offline
+
+For the proposed connected pilot, see [ChatVPT and the app permission model](assistant.md).
+
+Call `plan_assistant` with `{}` to browse the [built-in directory](catalog.md). Each result includes the internal route ID, display names, ViceNet address, listing and exact `sdkActions`. The tool returns structured data and the same JSON as text.
+
+| Try these arguments | What to look for |
+| --- | --- |
+| `{"mention":"@FaceSwap"}` | The model swap guide says **Preview**. FaceSwap has no SDK actions. |
+| `{"mention":"@Port Leonida Exchange"}` | The same storefront as `@portleonida.vice`. Roadmap topics have no target. |
+| `{"action":"refuelVehicles"}` | Both Garage and Mods share the fuel scope. |
+
+Use one exact `@` mention at a time. The launcher ID, label, full title, address and address without `.vice` work in any letter case. A mention alone includes guide topics. Adding an action requires an exact SDK key that belongs to that app. A guide title, target or search keyword grants no access.
+
+For example, a player wants to refuel the fleet while customizing a car. Test the following sample in `plan_assistant`.
+
+`{"mention":"@Garage","action":"refuelVehicles","sampleGrants":["vehicles.records.fuel"],"pendingScopes":["vehicles.customization"]}`
+
+The result flags a related edit because fuel and customization share a vehicle record. Try `vehicles.records.fuel` as the pending scope to see a duplicate instead. Omit `sampleGrants` to leave permissions unknown, or pass `[]` to model a denial. Only an exact scope for the mentioned app can appear in that list. Related scopes describe possible interactions and cannot expand the grant.
+
+These are hypothetical checks. The tool never reads installed apps or calls a model. Community apps remain data only. Use `check_conflicts` for public example manifests. The live editor must check [permissions, load order](permissions.md), the active save and pending changes again. Only the player can confirm staging and separately choose to send.
+
 ## Input and privacy
 
-Pass a public manifest object directly. Keep credentials, personal details, account data and saves out of tool arguments. The server has no network calls, file picker, write commands, script execution or console integration. It loads only its bundled modules, package metadata and example. Your MCP client can retain or transmit messages according to its own settings.
+Use public manifests or the listed planning fields only. Keep credentials, personal details, account data and saves out of tool arguments. The server has no network calls, file picker, write commands, script execution or console integration. It loads only its bundled modules, directory, package metadata and example. Your MCP client can retain or transmit messages according to its own settings.
 
 ## Protocol and tests
 
