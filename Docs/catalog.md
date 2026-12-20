@@ -4,7 +4,7 @@ Start with [the directory](../index.mjs). Each JSON entry defines a stable launc
 
 | Player destination | Directory entry | Useful companion |
 | --- | --- | --- |
-| My Garage | [garage](../Apps/garage.json) | [Default slot, paint palette and plate formatting](../Apps/slots.mjs) |
+| Garage | [garage](../Apps/garage.json) | [Default slot, paint palette and plate formatting](../Apps/slots.mjs) |
 | Face Swap | [faces](../Apps/faces.json) | [Salon preview](../Websites/salon.mjs) |
 | Health | [player](../Apps/player.json) | [Panel filters](../Apps/panels.mjs) |
 | Map | [map](../Apps/map.json) | [Panel filters](../Apps/panels.mjs) |
@@ -21,7 +21,7 @@ Start with [the directory](../index.mjs). Each JSON entry defines a stable launc
 
 ## A first change
 
-Suppose a player searches for “gas” and expects to find My Garage. Add the term to the garage keywords, check that the guide describes the existing action, and keep its stable ID. Run `node --test`. In your pull request, give the exact search term and the result you expect to open.
+Suppose a player searches for “gas” and expects to find Garage. Add the term to the garage keywords, check that the guide describes the existing action, and keep its stable ID. Run `node --test`. In your pull request, give the exact search term and the result you expect to open.
 
 Each guide row needs a unique ID, a short title, the player-facing detail, its sources, a destination within the app or null, and one status. **Read-only** means inspection, **Preview** identifies an interactive preview, and **Roadmap** marks a proposed feature. These labels describe the experience. A player’s save and platform decide which edits are possible.
 

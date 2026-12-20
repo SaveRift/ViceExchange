@@ -1,5 +1,7 @@
 # Build a Vice app
 
+For the new v2 format, see [Save permissions and load order](permissions.md). The following v1 example remains supported.
+
 A community app is one UTF-8 file named `vice.app.json` at the root of the default branch of a public GitHub repository. Keep the whole file, including whitespace, within 16 KiB.
 
 ```json

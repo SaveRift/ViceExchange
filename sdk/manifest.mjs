@@ -1,4 +1,6 @@
-// Public v1 data format. An app is JSON, with no scripts, markup, URLs or event handlers.
+import {requests} from './scopes.mjs';
+
+// Public v1 and v2 data formats. An app is JSON, with no scripts, markup, URLs or event handlers.
 export const capabilities=Object.freeze({
   health:'Restore health',armour:'Refill armour',refuelVehicles:'Refuel all vehicles',
   mapReveal:'Clear fog of war',relationship:'Max relationship',
@@ -20,13 +22,21 @@ function plain(value,max){
   return typeof value==='string'&&value.length>0&&value.length<=max&&value.trim()===value&&!/(?:[a-z][a-z\d+.-]*:|www\.)\S/i.test(value)&&!/[\p{Cc}\p{Cf}\p{Cs}\p{Zl}\p{Zp}<>]/u.test(value);
 }
 export function validateApp(data){
+  const expected=data?.schema===2?[...fields,'scopes','priority']:fields;
   if(!data||typeof data!=='object'||Array.isArray(data)||Object.getPrototypeOf(data)!==Object.prototype||
-    Object.keys(data).length!==fields.length||fields.some(key=>!Object.hasOwn(data,key))||data.schema!==1)
-    throw Error('Use the exact Vice app v1 fields.');
+    Object.keys(data).length!==expected.length||expected.some(key=>!Object.hasOwn(data,key))||![1,2].includes(data.schema))
+    throw Error('Use the exact Vice app v1 or v2 fields.');
   if(!validId(data.id))throw Error('Choose a unique .vice address with 3–32 lowercase letters, digits or hyphens.');
   if(!plain(data.name,32)||!plain(data.description,160))throw Error('Check the app name and description.');
   if(!icons.includes(data.icon)||!themes.includes(data.theme))throw Error('Choose a supported icon and theme.');
   if(!list(data.metrics,metrics)||!list(data.actions,capabilities)||!data.actions.length&&!data.metrics.length)
     throw Error('Choose at least one supported metric or action. Do not repeat items.');
+  if(data.schema===2){
+    if(!Number.isInteger(data.priority)||data.priority<0||data.priority>100)
+      throw Error('Priority must be a whole number from 0 to 100.');
+    const required=requests(data);
+    if(!Array.isArray(data.scopes)||data.scopes.length!==required.length||required.some(path=>!data.scopes.includes(path)))
+      throw Error('Request only the exact scopes for these actions: '+(required.join(', ')||'none')+'.');
+  }
   return data;
 }

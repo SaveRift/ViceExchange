@@ -2,7 +2,7 @@
   "id": "map",
   "label": "Map",
   "color": "#71e5e9",
-  "description": "Teleport, fog of war, discovery",
+  "description": "Locations, route planning and fog of war",
   "title": "Waypoint",
   "domain": "waypoint.vice",
   "keywords": "stunts properties landmarks fog collectibles teleport location gps coordinates travel",
@@ -16,7 +16,7 @@
         "Vice"
       ],
       "title": "Explore Leonida",
-      "detail": "Pan and zoom Waypoint, switch map styles and search save spots, shops, vehicle spawns and activity locations."
+      "detail": "Explore Leonida and search save spots, shops and activity locations. Waypoint shows your saved location when available."
     },
     {
       "id": "map-checklist",
@@ -26,7 +26,7 @@
         "Save Garage"
       ],
       "title": "Find missing collectibles",
-      "detail": "Filter location markers by status and open a linked entry in The Record."
+      "detail": "Filter location markers and mark finds during this session. These marks stay out of your save."
     },
     {
       "id": "teleport",
@@ -36,7 +36,7 @@
         "Save Garage"
       ],
       "title": "Teleport a character",
-      "detail": "Choose a marker or click the map, check the landing point and stage one destination for Lucia or Jason."
+      "detail": "Preview a destination for Lucia or Jason. Planning a route never moves a character in a linked save."
     },
     {
       "id": "coordinates",
@@ -59,7 +59,7 @@
         "Vice"
       ],
       "title": "Unlock map",
-      "detail": "Reveal fog of war in the sample without moving the player or granting discoveries."
+      "detail": "Stage a fog reveal on supported linked saves without moving the player or granting discoveries."
     },
     {
       "id": "map-region",

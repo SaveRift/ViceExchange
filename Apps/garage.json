@@ -1,9 +1,9 @@
 {
   "id": "garage",
-  "label": "My Garage",
+  "label": "Garage",
   "color": "#7cdcff",
   "description": "Manage, swap and customize vehicles",
-  "title": "My Garage",
+  "title": "Garage",
   "domain": "garage.vice",
   "keywords": "swap remove replace customize police livery paint trunk tires fuel service custom plates",
   "guide": [
@@ -39,7 +39,7 @@
         "Vice"
       ],
       "title": "Swap parking spots",
-      "detail": "Open Swap and pick another vehicle in My Garage to trade locations while keeping both trunks."
+      "detail": "Open Swap and pick another vehicle in Garage to trade locations while keeping both trunks."
     },
     {
       "id": "remove-vehicle",
@@ -86,7 +86,7 @@
         "Vice"
       ],
       "title": "License plates",
-      "detail": "Choose from 94 plate designs and set up to eight characters in Port Leonida or My Garage."
+      "detail": "Choose from 94 plate designs and set up to eight characters in Port Leonida or Garage."
     },
     {
       "id": "studio",
@@ -98,7 +98,7 @@
         "Handoff"
       ],
       "title": "Paint and finishes",
-      "detail": "Use the pencil at Port Leonida or Customize in My Garage. Choose a build preset, paint and finish. Some wraps and trim can differ."
+      "detail": "Use the pencil at Port Leonida or Customize in Garage. Choose a build preset, paint and finish. Some wraps and trim can differ."
     },
     {
       "id": "body-kit",

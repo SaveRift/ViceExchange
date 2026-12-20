@@ -4,7 +4,7 @@ import {readFile} from 'node:fs/promises';
 const types=new Map([
   ['/Demo/','text/html'],['/Demo/index.html','text/html'],['/Demo/playground.mjs','text/javascript'],
   ['/Demo/playground.css','text/css'],['/Demo/road-trip/vice.app.json','application/json'],
-  ['/sdk/manifest.mjs','text/javascript'],
+  ['/sdk/manifest.mjs','text/javascript'],['/sdk/scopes.mjs','text/javascript'],
 ]);
 const origin='http://127.0.0.1:4175';
 createServer(async(req,res)=>{

@@ -15,7 +15,7 @@ Use Node.js 22.12 or later. Configure your MCP client to launch `node` with the 
 
 On Windows, forward slashes work in a JSON path such as `C:/Projects/ViceExchange/tools/mcp.mjs`. Launch Node directly so package manager banners stay off the protocol stream. No package installation, account or API key is needed.
 
-## Try the three tools
+## Try the tools
 
 1. Call `list_capabilities` with `{}` to see available action and metric keys with their labels, plus icons and themes.
 2. Call `preview_app` with `{}` to see the bundled [Road Trip example](../Demo/road-trip/vice.app.json). The preview describes the fields and buttons in text.
@@ -36,7 +36,10 @@ On Windows, forward slashes work in a JSON path such as `C:/Projects/ViceExchang
 }
 ```
 
-Both tools check the manifest with the [public SDK](../sdk/manifest.mjs). A successful check confirms the local format and supported labels. It does not reserve the address, install the app or establish eligibility for any action in a particular save.
+4. Call `list_sections` with `{}` for the [section index](sections.md), exact supported operations, risk prompts and related scopes.
+5. Call `check_conflicts` with a `manifests` array of one to twelve distinct public manifests. It returns the suggested order, shared requests and built-in apps that use the same fields. One can be the [Roadside example](permissions.md), the other the [Road Trip example](../Demo/road-trip/vice.app.json). They share vehicle fuel access.
+
+The validation and preview tools check the manifest with the [public SDK](../sdk/manifest.mjs). A successful check confirms the local format and supported labels. It does not reserve the address, install the app or establish eligibility for any action in a particular save.
 
 ## Input and privacy
 

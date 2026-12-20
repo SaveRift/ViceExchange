@@ -1,5 +1,7 @@
 # Security and player privacy
 
+[Scope rules](Docs/permissions.md) apply to each requested edit. A priority value cannot authorize a field, remove a pending change or grant transfer access.
+
 Report a concern privately to [admin@saverift.com](mailto:admin@saverift.com). Include the affected version, a short description and reproduction steps using a toy manifest. Please leave private account information, save files, access tokens and screenshots of customer data out of reports.
 
 ## What happens on installation

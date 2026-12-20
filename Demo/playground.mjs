@@ -1,5 +1,6 @@
 import {capabilities, icons, maxBytes, metrics, themes, validateApp} from '../sdk/manifest.mjs';
 
+import {operations} from '../sdk/scopes.mjs';
 const get = id => document.getElementById(id);
 const source = get('source');
 const dialog = document.querySelector('dialog');
@@ -41,7 +42,9 @@ function showActions() {
       if (staged.delete(key)) return showActionsAndFocus(key);
       pending = key;
       get('review').textContent = capabilities[key];
-      get('effect').textContent = effects[key];
+      const operation=operations[key];
+      get('effect').textContent = effects[key]+' '+operation.scope+' · Shared with '+operation.apps.join(', ');
+      dialog.querySelector('[value="stage"]').textContent=operation.caution?'Review effects':'Stage action';
       dialog.returnValue = 'cancel';
       dialog.showModal();
     };
@@ -58,6 +61,14 @@ function showActionsAndFocus(key) {
 }
 dialog.onclose = () => {
   if (pending && dialog.returnValue === 'stage') {
+    const button=dialog.querySelector('[value="stage"]');
+    if(button.textContent==='Review effects'){
+      get('effect').textContent=operations[pending].caution;
+      button.textContent='Yes, stage change';
+      dialog.returnValue='cancel';
+      dialog.showModal();
+      return;
+    }
     staged.add(pending);
     showActionsAndFocus(pending);
   }

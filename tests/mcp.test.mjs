@@ -30,12 +30,30 @@ test('stdio supports discovery and stateless requests with version and capabilit
   assert.deepEqual(info.result.capabilities, {tools:{}});
   assert.equal(list.id, 0);
   assert.equal(list.result.resultType, 'complete');
-  assert.deepEqual(list.result.tools.map(t => t.name), ['list_capabilities','validate_app','preview_app']);
+  assert.deepEqual(list.result.tools.map(t => t.name), ['list_capabilities','list_sections','check_conflicts','validate_app','preview_app']);
   assert.ok(list.result.tools.every(t => t.annotations.readOnlyHint && !t.annotations.openWorldHint));
-  assert.deepEqual(JSON.parse(catalog.result.content[0].text), {schema:1, actions:capabilities, metrics, icons, themes});
+  assert.deepEqual(JSON.parse(catalog.result.content[0].text), {schema:1, schemas:[1,2], actions:capabilities, metrics, icons, themes});
   assert.equal(unsupported.error.code, -32022);
   assert.deepEqual(unsupported.error.data.supported, info.result.supportedVersions);
   assert.equal(missing.error.code, -32602);
+});
+
+test('read-only scope tooling labels unknown sections and flags competing requests',()=>{
+  const next={...app,id:'car-kit.vice',schema:2,priority:80,actions:['refuelVehicles'],scopes:['vehicles.records.fuel']};
+  const [dir,scan,bad,collision,ok]=exchange(call(1,'list_sections',{}),
+    call(2,'check_conflicts',{manifests:[app,next]}),
+    call(3,'check_conflicts',{manifests:[{...next,scopes:['vehicles']}]}),
+    call(4,'check_conflicts',{manifests:[next,next]}),call(5,'validate_app',{manifest:next}));
+  const parsed=row=>JSON.parse(row.result.content[0].text);
+  assert.equal(parsed(dir).sections.length,82);
+  assert.equal(parsed(dir).sections[37].name,'PlayerAppearance');
+  assert.equal(parsed(dir).sections[3].id,'$0xd3f59a5e');
+  assert.equal(parsed(dir).sections[3].name,null);
+  assert.deepEqual(parsed(scan).order,[next.id,app.id]);
+  assert.equal(parsed(scan).conflicts[0].scope,next.scopes[0]);
+  assert.equal(bad.result.isError,true);
+  assert.equal(collision.result.isError,true);
+  assert.equal(ok.result.isError,false);
 });
 
 test('legacy initialization, silent notifications and text-only previews', () => {

@@ -1,6 +1,7 @@
 import {readFile,stat} from 'node:fs/promises';
 import {maxBytes,metrics,capabilities,validateApp} from '../sdk/manifest.mjs';
 
+import {operations} from '../sdk/scopes.mjs';
 const file=process.argv[2]||'vice.app.json';
 try{
   const info=await stat(file);
@@ -11,7 +12,12 @@ try{
   console.log(app.name+'  ·  '+app.id+'  ·  '+app.icon+' / '+app.theme);
   console.log(app.description);
   for(const id of app.metrics)console.log('  ◇  '+metrics[id]);
-  for(const id of app.actions)console.log('  →  '+capabilities[id]);
+  console.log('Default priority · '+(app.priority??0));
+  for(const id of app.actions){
+    const op=operations[id];
+    console.log('  →  '+capabilities[id]+' · '+op.scope+' · Shared with '+op.apps.join(', '));
+    if(op.caution)console.log('     '+op.caution);
+  }
 }catch(error){
   console.error(error instanceof SyntaxError?'Invalid JSON.':error.message);
   process.exitCode=1;

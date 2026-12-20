@@ -1,5 +1,7 @@
 import {once} from 'node:events';
 import {capabilities, icons, metrics, themes, validateApp} from '../sdk/manifest.mjs';
+import {byPriority,compareApps,operations,requests,dependencies} from '../sdk/scopes.mjs';
+import sections from '../sdk/sections.json' with {type:'json'};
 import demo from '../Demo/road-trip/vice.app.json' with {type:'json'};
 import pkg from '../package.json' with {type:'json'};
 
@@ -14,11 +16,15 @@ const tokens = items => ({type:'array', uniqueItems:true, items:{type:'string', 
 const manifest = {
   type:'object', additionalProperties:false, required:Object.keys(demo),
   properties:{
-    schema:{type:'integer', const:1}, id:{type:'string', description:'A unique address ending in .vice'},
+    schema:{type:'integer', enum:[1,2]}, id:{type:'string', description:'A unique address ending in .vice'},
     name:{type:'string', maxLength:32}, description:{type:'string', maxLength:160},
     icon:{type:'string', enum:icons}, theme:{type:'string', enum:themes},
     metrics:tokens(metrics), actions:tokens(capabilities),
+    scopes:{type:'array', uniqueItems:true, items:{type:'string',enum:Object.values(operations).map(op=>op.scope)}},
+    priority:{type:'integer',minimum:0,maximum:100},
   },
+  if:{properties:{schema:{const:2}}},then:{required:['scopes','priority']},
+  else:{not:{anyOf:[{required:['scopes']},{required:['priority']}] }},
 };
 function tool(name, description, properties, required = []) {
   return {name, description, inputSchema:{type:'object', properties, required, additionalProperties:false},
@@ -26,15 +32,28 @@ function tool(name, description, properties, required = []) {
 }
 const tools = [
   tool('list_capabilities', 'List the supported Vice app actions, metrics, icons and themes.', {}),
+  tool('list_sections','List the native section directory, supported requests and compatibility warnings.',{}),
+  tool('check_conflicts','Check shared edit scopes in up to 12 public manifests in default priority order.',
+    {manifests:{type:'array',minItems:1,maxItems:12,items:manifest}},['manifests']),
   tool('validate_app', 'Check one public Vice app manifest against the local SDK.', {manifest}, ['manifest']),
   tool('preview_app', 'Describe the app offline. Omit the manifest to preview Road Trip. No actions run.', {manifest}),
 ];
 
 const text = (text, isError = false) => ({content:[{type:'text', text}], isError});
 function call(name, args) {
-  if (name === 'list_capabilities') {
+  if(name==='check_conflicts'){
+    if(Object.keys(args).length!==1||!Array.isArray(args.manifests)||args.manifests.length<1||args.manifests.length>12)
+      return text('Provide one to twelve manifests.',true);
+    let apps;
+    try { apps=args.manifests.map(validateApp).sort(byPriority); } catch(error) { return text(error.message,true); }
+    if(new Set(apps.map(a=>a.id)).size!==apps.length)return text('Each app needs a distinct address.',true);
+    return text(JSON.stringify({order:apps.map(a=>a.id),conflicts:compareApps(apps),
+      sharedWithBuiltIns:apps.map(a=>({app:a.id,edits:a.actions.map(k=>operations[k])}))}));
+  }
+  if (name === 'list_sections'||name === 'list_capabilities') {
     if (Object.keys(args).length) return text('This tool takes no arguments.', true);
-    return text(JSON.stringify({schema:1, actions:capabilities, metrics, icons, themes}));
+    if(name==='list_sections')return text(JSON.stringify({sections,operations,dependencies}));
+    return text(JSON.stringify({schema:1, schemas:[1,2], actions:capabilities, metrics, icons, themes}));
   }
   if (Object.keys(args).some(key => key !== 'manifest')) return text('Pass only a manifest object.', true);
   let app;
@@ -51,6 +70,8 @@ function call(name, args) {
     'Icon · ' + app.icon + ' | Theme · ' + app.theme,
     'Metrics · ' + labels(app.metrics, metrics),
     'Actions · ' + labels(app.actions, capabilities),
+    'Priority · '+(app.priority??0)+' | Scopes · '+(requests(app).join(', ')||'Read only'),
+    ...app.actions.map(k=>operations[k]).map(op=>op.scope+' · Shared with '+op.apps.join(', ')+(op.caution?' · '+op.caution:'')),
     'No save was opened and no actions ran.',
   ].join('\n'));
 }

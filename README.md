@@ -2,7 +2,7 @@
 
 Build a phone app, improve a ViceNet storefront or help a player find the right tool for their story save.
 
-[Try the playground](#run-the-playground) · [Build an app](Docs/manifest.md) · [Use MCP](Docs/mcp.md) · [Contribute](CONTRIBUTING.md) · [Safety](SECURITY.md)
+[Try the playground](#run-the-playground) · [Build an app](Docs/manifest.md) · [Permissions](Docs/permissions.md) · [Section index](Docs/sections.md) · [Use MCP](Docs/mcp.md) · [Contribute](CONTRIBUTING.md) · [Safety](SECURITY.md)
 
 ![Road Trip in the local ViceExchange playground showing story completion, vehicle count and two actions](Docs/playground.png)
 
@@ -24,7 +24,8 @@ Prefer a terminal? Run `node tools/preview.mjs vice.app.json`. To make an assist
 1. Copy [Road Trip](Demo/road-trip/vice.app.json) into the root of your own public GitHub repository as `vice.app.json`. Give it a distinctive name and address.
 2. In Vice Exchange, open **Settings → Developer Mode**. Enter `owner/repository` and select **Inspect app**.
 3. Check the source, revision, requested fields and actions. Keep the detected icon or select one. Confirm the address and choose **Install on this device**.
-4. Find it under **All apps → Community apps**. An available action opens a review. Choosing **Stage change** adds it to **Your changes**. Sending remains a separate player action.
+4. Open **Settings → Developer Mode → App load order** to change permissions and drag preferred apps to the top. Shared edits go to the first permitted app.
+5. Find it under **All apps → Community apps**. An available action opens a review. Choosing **Stage change** adds it to **Your changes**. Sending remains a separate player action.
 
 The copy on your device stays at the inspected revision. Remove and reinstall it to review an update. Turning off Developer Mode hides installed apps. See [permissions and troubleshooting](Docs/manifest.md).
 
@@ -32,7 +33,7 @@ The copy on your device stays at the inspected revision. Remove and reinstall it
 
 | Folder | What you can work on |
 | --- | --- |
-| [Apps](Apps/) | My Garage, Face Swap, Health, Map, Mods, Progress, Trophies, Repairs and Guide |
+| [Apps](Apps/) | Garage, Face Swap, Health, Map, Mods, Progress, Trophies, Repairs and Guide |
 | [Websites](Websites/) | Port Leonida Exchange, Lock & Stock, Night Deposit, Sahara Supplies and After Hours |
 | [Demo](Demo/) | A working example and browser playground |
 | [Docs](Docs/) | App format, contribution map and MCP setup |
