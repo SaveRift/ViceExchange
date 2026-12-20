@@ -1,0 +1,32 @@
+{
+  "id": "trophies",
+  "label": "Trophies",
+  "color": "#ffce83",
+  "description": "Achievements, milestones, awards",
+  "title": "The Laurels",
+  "domain": "laurels.vice",
+  "keywords": "",
+  "guide": [
+    {
+      "id": "trophies",
+      "target": null,
+      "status": "Read-only",
+      "sources": [
+        "Save Garage",
+        "Vice"
+      ],
+      "title": "Trophies and achievements",
+      "detail": "Search 55 goals, filter by medal grade, reveal spoilers and inspect projected prerequisites."
+    },
+    {
+      "id": "awards",
+      "target": null,
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Profile awards",
+      "detail": "Completing profile awards is unavailable. Only the platform can grant a trophy or achievement."
+    }
+  ]
+}

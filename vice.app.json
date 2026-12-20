@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "road-trip.vice",
+  "name": "Road Trip",
+  "icon": "car",
+  "theme": "coast",
+  "description": "Check your progress and get the garage ready for the next drive.",
+  "metrics": [
+    "progress",
+    "vehicles"
+  ],
+  "actions": [
+    "refuelVehicles",
+    "armour"
+  ]
+}

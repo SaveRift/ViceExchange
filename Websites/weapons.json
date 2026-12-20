@@ -1,0 +1,200 @@
+{
+  "id": "weapons",
+  "label": "Weapons",
+  "color": "#ffab58",
+  "description": "Armory, named variants, loadouts",
+  "title": "Lock & Stock",
+  "domain": "locksnstock.vice",
+  "keywords": "gun ammo attachments loadout armory named 3d viewer models",
+  "guide": [
+    {
+      "id": "weapon-catalog",
+      "target": null,
+      "status": "Read-only",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff",
+        "Vice"
+      ],
+      "title": "Weapons catalog",
+      "detail": "Find stock, character and named variants by type. Compare ratings and see which character owns the exact kit."
+    },
+    {
+      "id": "weapon-3d",
+      "target": "adb-fra",
+      "status": "Read-only",
+      "sources": [
+        "Save Garage",
+        "Vice"
+      ],
+      "title": "Weapon previews",
+      "detail": "Choose Inspect model when available. Fitted parts, finishes and named variants can differ from the model."
+    },
+    {
+      "id": "weapon-add",
+      "target": null,
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff",
+        "Vice"
+      ],
+      "title": "Add a missing weapon",
+      "detail": "Select an eligible kit and choose Lucia, Jason or both according to ownership."
+    },
+    {
+      "id": "ammo",
+      "target": "duke-556",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Refill ammunition",
+      "detail": "On the workbench, choose the character and refill carried rounds under Ammo."
+    },
+    {
+      "id": "stun",
+      "target": "duke-556",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Missing stun ammo",
+      "detail": "Use Ammo to add a sample non-lethal ammo type separately from a refill."
+    },
+    {
+      "id": "parts",
+      "target": "duke-556",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Weapon attachments",
+      "detail": "Try a sight or grip under Parts. Handguns also have a magazine option."
+    },
+    {
+      "id": "finishes",
+      "target": "duke-556",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Finishes and spare parts",
+      "detail": "Unlock a finish or spare parts while keeping the fitted equipment."
+    },
+    {
+      "id": "weapon-kits",
+      "target": "duke-556",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff",
+        "Vice"
+      ],
+      "title": "Switch kits",
+      "detail": "Inspect owned variants under Kits and equip a different one for the selected character."
+    },
+    {
+      "id": "weapon-remove",
+      "target": "duke-556",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Remove a spare",
+      "detail": "Choose Lucia on the Duke workbench. Review the spare and its attached parts. Stock, story and active kits stay protected."
+    },
+    {
+      "id": "weapon-swap",
+      "target": null,
+      "status": "Preview",
+      "sources": [
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Replace a spare at capacity",
+      "detail": "Open Lucia’s spare Cold War kit to browse eligible replacements and review the loss of its attached parts."
+    },
+    {
+      "id": "chapter-one",
+      "target": null,
+      "status": "Roadmap",
+      "sources": [
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Chapter 1 weapons",
+      "detail": "The early story package must skip five protected guns and their unlocks while preserving owned copies."
+    },
+    {
+      "id": "weapon-delete",
+      "target": "duke-556",
+      "status": "Roadmap",
+      "sources": [
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Remove all copies of a gun",
+      "detail": "Full removal needs a count of every copy and attachment while preserving Unarmed and the other character."
+    },
+    {
+      "id": "weapon-bulk",
+      "target": "weapon-bulk",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Factory weapons by class",
+      "detail": "Choose a character and review capacity and skipped choices before adding eligible stock weapons."
+    },
+    {
+      "id": "ammo-bulk",
+      "target": "weapon-bulk",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Refill an owned rack",
+      "detail": "Review a refill for one character’s sample weapons."
+    },
+    {
+      "id": "weapon-unlocks",
+      "target": null,
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Group grants and reset",
+      "detail": "All editions, camos, unlock flags, all ammo types and bulk removal or reset need capacity and story checks."
+    },
+    {
+      "id": "weapon-rendering",
+      "target": null,
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "3D parts fitting",
+      "detail": "Displaying each fitted attachment and the entire gun library needs additional verified models."
+    }
+  ]
+}

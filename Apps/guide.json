@@ -1,0 +1,35 @@
+{
+  "id": "guide",
+  "label": "Guide",
+  "color": "#8ff2fe",
+  "description": "Index of tools, capabilities and planned features",
+  "title": "Field Guide",
+  "domain": "guide.vice",
+  "keywords": "",
+  "guide": [
+    {
+      "id": "guide",
+      "target": null,
+      "status": "Read-only",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff",
+        "Vice"
+      ],
+      "title": "Field Guide",
+      "detail": "Find a feature by section or availability. Roadmap entries explain what is missing."
+    },
+    {
+      "id": "assistant",
+      "target": null,
+      "status": "Roadmap",
+      "sources": [
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Walkthrough and AI assistant",
+      "detail": "Guided setup, offline planning and Gemini integration are outside this preview. The guide works locally."
+    }
+  ]
+}

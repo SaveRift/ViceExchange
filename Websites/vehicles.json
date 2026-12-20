@@ -1,0 +1,115 @@
+{
+  "id": "vehicles",
+  "label": "Vehicles",
+  "color": "#ba9bff",
+  "description": "Standouts, stock, land, air, water",
+  "title": "Port Leonida Exchange",
+  "domain": "portleonida.vice",
+  "keywords": "scooter bros cars aircraft boats standouts dealer 3d viewer models",
+  "guide": [
+    {
+      "id": "showroom",
+      "target": null,
+      "status": "Read-only",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff",
+        "Vice"
+      ],
+      "title": "Vehicle showroom",
+      "detail": "Search by model, filter classes or sort by speed, street and off-road ratings. See stock and named Standouts."
+    },
+    {
+      "id": "vehicle-picks",
+      "target": null,
+      "status": "Read-only",
+      "sources": [
+        "Vice"
+      ],
+      "title": "Hot Today",
+      "detail": "Check the featured vehicle selection before applying search filters."
+    },
+    {
+      "id": "vehicle-3d",
+      "target": "montagne-xl",
+      "status": "Read-only",
+      "sources": [
+        "Save Garage",
+        "Vice"
+      ],
+      "title": "Vehicle previews",
+      "detail": "Compare stock and named variants. Drag to rotate supported models, right-drag to pan or use the camera to check the catalog photo."
+    },
+    {
+      "id": "placement",
+      "target": null,
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff",
+        "Vice"
+      ],
+      "title": "Add a car or bike",
+      "detail": "Select + on a vehicle for the next open slot. Select a slot in the strip first to pick a destination or trade."
+    },
+    {
+      "id": "scooter-bros",
+      "target": null,
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff",
+        "Vice"
+      ],
+      "title": "Scooter Bros delivery",
+      "detail": "Scooter Bros slots follow the divider. Eligible vehicles use them automatically once the garage slots fill."
+    },
+    {
+      "id": "air-water",
+      "target": null,
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Vice"
+      ],
+      "title": "Aircraft and watercraft",
+      "detail": "Look under the air or water classes. Eligible trial placements require approval and can fail in game."
+    },
+    {
+      "id": "replace-car",
+      "target": null,
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Replace an owned vehicle",
+      "detail": "Check the exact bay and approve losing the original car and its trunk contents."
+    },
+    {
+      "id": "vehicle-references",
+      "target": null,
+      "status": "Roadmap",
+      "sources": [
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "SKILLER vehicle references",
+      "detail": "The separate list of 788 names and six extra presets needs individual matches before it can support additions."
+    },
+    {
+      "id": "special-vehicles",
+      "target": null,
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Edition, armed and emergency builds",
+      "detail": "The full police, EMS, fire, edition and special preset library needs model-specific delivery checks."
+    }
+  ]
+}

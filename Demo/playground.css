@@ -1,0 +1,164 @@
+* { box-sizing:border-box }
+[hidden], .symbols { display:none }
+:root {
+  --line:#2c3c4b;
+  --muted:#afbece;
+  --mint:#71ead2;
+  --panel:#142232;
+  color:#f5f8fa;
+  background:#091320;
+  font:16px/1.45 system-ui,sans-serif;
+}
+body {
+  margin:0;
+  min-height:100vh;
+  background:radial-gradient(ellipse at 78% 30%,#17394780,transparent 64%);
+}
+.wrap { width:min(1120px,92%); margin:auto }
+header { border-bottom:1px solid var(--line) }
+header .wrap, .heading, .bar, .status, .footer, .identity, form, button, header strong {
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+header .wrap, .heading, .footer, .status { justify-content:space-between }
+header .wrap { min-height:67px }
+header strong { font-size:19px; letter-spacing:-.7px }
+header svg { width:34px; color:var(--mint) }
+.local, .status { font-size:13px; font-weight:550; color:var(--mint) }
+.local::before, #status::before {
+  content:'';
+  display:inline-block;
+  width:7px;
+  height:7px;
+  background:currentColor;
+  border-radius:50%;
+  margin-right:8px;
+  vertical-align:2px;
+}
+h1,h2,h3,p,dl,dd { margin:0 }
+h1 { font-size:clamp(28px,3vw,38px); line-height:1.16; letter-spacing:-.05em }
+h2, label { font-size:16px; font-weight:620; letter-spacing:-.015em }
+h3 { font-size:26px; letter-spacing:-.04em; line-height:1.15 }
+p { color:var(--muted); font-size:15px }
+small { font:13px/1.45 ui-monospace,Consolas,monospace; color:var(--muted); white-space:nowrap }
+.heading { margin:32px 0 24px }
+.heading p { margin-top:8px }
+button {
+  background:#203245;
+  border:1px solid #354859;
+  border-radius:9px;
+  padding:10px 15px;
+  font:600 14px/1.3 system-ui,sans-serif;
+  color:inherit;
+  gap:8px;
+  justify-content:center;
+  cursor:pointer;
+  white-space:nowrap;
+}
+button:enabled:hover { background:#30465c }
+button:active { transform:translateY(1px) }
+button:disabled { cursor:default; color:#93a4b8 }
+:focus-visible { outline:3px solid var(--mint); outline-offset:3px }
+button svg, .identity svg { width:17px; height:17px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linejoin:round; stroke-linecap:round }
+.workspace { display:grid; grid-template-columns:1.1fr 1fr; gap:22px }
+section, dialog {
+  min-width:0;
+  border-radius:18px;
+  background:var(--panel);
+  border:1px solid var(--line);
+  box-shadow:0 12px 50px #020a1626;
+  overflow:hidden;
+}
+.bar, .footer, .status { padding:10px 20px; min-height:59px; font-size:14px }
+.bar { border-bottom:1px solid var(--line) }
+.bar :is(h2,label) { margin-right:auto }
+label { font-family:ui-monospace,Consolas,monospace }
+label span { color:var(--mint) }
+.bar button, .footer button { font-size:13px; padding:8px 11px }
+#format, .footer button { border-color:transparent; background:transparent; color:var(--muted) }
+#format:enabled:hover, .footer button:enabled:hover { color:white; text-decoration:underline }
+.footer button:disabled { opacity:.7 }
+#copy-json, .primary { background:var(--mint); border-color:var(--mint); color:#092f32 }
+#copy-json:enabled:hover, .primary:hover { background:#abfff1 }
+#copy-json:disabled { color:#a9bdc5; background:#26394a; border-color:transparent }
+.editor { display:flex; flex-direction:column }
+textarea {
+  flex:1;
+  width:100%;
+  min-height:410px;
+  background:#0c1827;
+  color:#d3ecff;
+  caret-color:var(--mint);
+  padding:21px 24px;
+  border:none;
+  resize:none;
+  font:15px/1.58 ui-monospace,Consolas,monospace;
+  tab-size:2;
+}
+textarea:focus-visible { outline-offset:-2px; outline-width:2px }
+.status, .footer { border-top:1px solid var(--line); min-height:52px }
+.status { overflow-wrap:anywhere }
+[aria-invalid=true]+.status { color:#ffae9f }
+#empty { padding:32px }
+#app {
+  --sky:#4fbcc9;
+  --horizon:#ffba94;
+  --sun:#fff2b9;
+  --water:#39bbbe;
+  --accent:var(--mint);
+}
+#app[data-theme=sunset] { --sky:#b8598e; --horizon:#ff9469; --water:#c05775; --accent:#ffb49a }
+#app[data-theme=midnight] { --sky:#242d6a; --horizon:#ab83cc; --sun:#ebefff; --water:#5152a2; --accent:#d4bdff }
+.coast { width:100%; display:block; height:clamp(120px,11vw,154px) }
+.body { padding:20px 24px 24px; overflow-wrap:anywhere }
+.identity svg { flex:none; border-radius:15px; background:var(--accent); color:#0a2231; height:52px; width:52px; padding:11px }
+.identity > div { min-width:0 }
+.identity small { color:var(--accent); white-space:normal }
+.body p { margin-top:12px }
+#metrics { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; margin-top:20px }
+#metrics div { border-left:2px solid var(--accent); padding-left:14px }
+#metrics dt, .footer { color:var(--muted); font-size:14px }
+#metrics dd { font-size:23px; font-weight:650; letter-spacing:-.04em }
+#actions { display:grid; gap:9px; margin-top:22px }
+#actions:empty,#metrics:empty { display:none }
+#actions button { padding:14px 16px; justify-content:space-between; white-space:normal; text-align:left }
+#actions span { color:var(--accent); font-size:13px; flex:none }
+.footer button { margin-right:-10px }
+details { padding:20px 0 36px; font-size:14px; color:var(--muted) }
+summary { width:fit-content; cursor:pointer; font-weight:600 }
+details dl { margin:14px 0 }
+details dl div { display:flex; padding:5px 0; gap:24px }
+details dt { min-width:70px; color:var(--mint) }
+details dd { font:14px/1.55 ui-monospace,Consolas,monospace }
+dialog { width:min(405px,92%); padding:26px; color:inherit }
+dialog::backdrop { background:#010714bd }
+dialog h2 { font-size:23px }
+dialog p { margin-top:10px }
+dialog p:first-of-type { color:inherit }
+form { margin-top:24px; justify-content:flex-end }
+@media(max-width:830px) {
+  .wrap { width:min(94%,580px) }
+  .workspace { grid-template-columns:1fr; gap:18px }
+  .heading { flex-wrap:wrap; margin:24px 0 18px }
+  textarea { min-height:300px; padding:16px; font-size:16px }
+  .coast { height:auto }
+}
+@media(max-width:500px) {
+  .wrap { width:92% }
+  .bar, .status, .footer { gap:4px; padding:10px 13px }
+  .bar button { min-height:39px; padding:8px }
+  label { font-size:14px }
+  label span { display:none }
+  .body { padding:18px 15px }
+  .status small { font-size:11px }
+  #actions button { padding:13px 11px }
+  #actions span { flex:0 auto; text-align:right }
+  .heading button { font-size:13px }
+}
+@media(max-width:355px) {
+  #copy-json svg { display:none }
+  .bar button { padding-inline:5px }
+  header strong { font-size:17px; gap:6px }
+  .local { font-size:12px }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "money",
+  "label": "Finances",
+  "color": "#5af2bc",
+  "description": "Cash, wallets, bank",
+  "title": "Night Deposit",
+  "domain": "nightdeposit.vice",
+  "keywords": "buckme bank cash transfer savings deposits wallets",
+  "guide": [
+    {
+      "id": "early-wallet",
+      "target": "Accounts",
+      "status": "Roadmap",
+      "sources": [
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Jason-only early saves",
+      "detail": "The samples have both characters. An unavailable wallet cannot be treated as a zero balance."
+    },
+    {
+      "id": "wallets",
+      "target": "Accounts",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff",
+        "Vice"
+      ],
+      "title": "Cash for Lucia and Jason",
+      "detail": "Set each wallet in whole dollars, use a preset or fill both to the sample limit of $20,000."
+    },
+    {
+      "id": "bank",
+      "target": "Accounts",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff",
+        "Vice"
+      ],
+      "title": "Shared bank balance",
+      "detail": "Compare a custom amount or a preset with the original balance. Real limits depend on the save."
+    },
+    {
+      "id": "statement-bank",
+      "target": "Statement",
+      "status": "Read-only",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "BuckMe statement",
+      "detail": "Inspect checking, Family Savings, cash stash availability and pending deposits separately."
+    },
+    {
+      "id": "bank-tiers",
+      "target": "Statement",
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Account tiers and deposits",
+      "detail": "Independent savings, cash stash, premium tiers, extra stacks and pending deposit edits need verified spendable balances."
+    },
+    {
+      "id": "bank-audit",
+      "target": "Bank check",
+      "status": "Read-only",
+      "sources": [
+        "Save Garage",
+        "Vice"
+      ],
+      "title": "Spending ledger check",
+      "detail": "See which sample has a mismatch and why a repair can conflict with a balance edit."
+    }
+  ]
+}

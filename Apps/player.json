@@ -1,0 +1,138 @@
+{
+  "id": "player",
+  "label": "Health",
+  "color": "#ff81b1",
+  "description": "Health, armour, skills, relationship",
+  "title": "Pulse",
+  "domain": "pulse.vice",
+  "keywords": "player armour armor muscle health weight focus strength stamina cardio gym stats",
+  "guide": [
+    {
+      "id": "vitals",
+      "target": "Vitals",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Health, armour and special meter",
+      "detail": "Choose a character and stage a refill. Pulse shows sample trends for each meter."
+    },
+    {
+      "id": "capacity",
+      "target": "Training",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Capacity bars",
+      "detail": "Raise health, stamina or focus capacity independently of skill levels."
+    },
+    {
+      "id": "skills",
+      "target": "Training",
+      "status": "Read-only",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Skills and levels",
+      "detail": "Inspect the training record for the selected character. Skill edits are paused."
+    },
+    {
+      "id": "training",
+      "target": "Training",
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Gyms and player growth",
+      "detail": "Changing skill levels, completing gym challenges and repairing training progress require verified progression rules."
+    },
+    {
+      "id": "physique",
+      "target": "Physique",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Body sliders",
+      "detail": "Try muscle and weight settings locally. These controls do not create a saved change."
+    },
+    {
+      "id": "body-codes",
+      "target": "Physique",
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Body codes and proportions",
+      "detail": "Chest and hip settings, additional body proportions and sharing body codes require a compatible appearance model."
+    },
+    {
+      "id": "body-stats",
+      "target": "Physique",
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Physique presets and calories",
+      "detail": "Lean, ripped and shredded presets, persistent body changes and arbitrary calorie edits remain unavailable."
+    },
+    {
+      "id": "relationship",
+      "target": "Profile",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Relationship",
+      "detail": "Preview raising the shared relationship between Lucia and Jason."
+    },
+    {
+      "id": "profile",
+      "target": "Profile",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Criminal profile",
+      "detail": "Try the Professional setting for one character."
+    },
+    {
+      "id": "body-armour",
+      "target": "Vitals",
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Remove body armour",
+      "detail": "The sample offers refills only. Removing equipped armour requires an equipment check."
+    },
+    {
+      "id": "irredeemable",
+      "target": "Profile",
+      "status": "Roadmap",
+      "sources": [
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Irredeemable and custom tiers",
+      "detail": "Permanent profile choices and unrestricted criminal reputation values stay locked."
+    }
+  ]
+}

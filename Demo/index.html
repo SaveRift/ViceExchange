@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Manifest playground · Vice Exchange</title>
+  <link rel="stylesheet" href="./playground.css">
+  <script type="module" src="./playground.mjs"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="car" viewBox="0 0 24 24"><path d="m4 10 2-5h12l2 5m-16 0h16l2 3v5H2v-5zM5 18v2m14-2v2M5 14h2m10 0h2M2 9l2 1m18-1-2 1"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 4 13C-2 6 6 0 12 6c6-6 14 0 8 7Z"/></symbol>
+    <symbol id="map" viewBox="0 0 24 24"><path d="m2 6 7-3 6 3 7-3v15l-7 3-6-3-7 3zM9 3v15m6-12v15"/></symbol>
+    <symbol id="tools" viewBox="0 0 24 24"><path d="M21 6a7 7 0 0 1-9 9l-6 6a2 2 0 0 1-3-3l6-6a7 7 0 0 1 9-9l-5 5 3 3z"/></symbol>
+    <symbol id="bolt" viewBox="0 0 24 24"><path d="M14 2 3 14h8l-1 8 11-13h-8z"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></symbol>
+    <symbol id="gauge" viewBox="0 0 24 24"><path d="M3 18a10 10 0 1 1 18 0H3zm9-5 5-5"/><circle cx="12" cy="13" r="1.4"/></symbol>
+    <symbol id="star" viewBox="0 0 24 24"><path d="m12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></symbol>
+    <symbol id="reset" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 2 8"/></symbol>
+  </svg>
+  <header><div class="wrap">
+    <strong><svg viewBox="0 0 36 28" aria-hidden="true"><path fill="currentColor" d="M0 1h8l6 16L24 1h9L16 27h-6z"/><path fill="#fbac88" d="M12 1h8l-5 8z"/></svg>Vice Exchange</strong>
+    <span class="local">Local demo</span>
+  </div></header>
+  <main class="wrap">
+    <div class="heading">
+      <div><h1>Manifest playground</h1><p>Edit your app JSON to update the preview. All data and actions are simulated.</p></div>
+      <button id="restore" disabled><svg aria-hidden="true"><use href="#reset"/></svg>Reset example</button>
+    </div>
+    <div class="workspace">
+      <section class="editor" aria-labelledby="file">
+        <div class="bar">
+          <label id="file" for="source"><span aria-hidden="true">{ }</span> vice.app.json</label>
+          <button id="format" disabled>Format</button>
+          <button id="copy-json" disabled><svg aria-hidden="true"><use href="#copy"/></svg>Copy JSON</button>
+        </div>
+        <textarea id="source" spellcheck="false" autocapitalize="off" autocomplete="off" aria-describedby="status" placeholder="Paste a Vice app manifest here"></textarea>
+        <div class="status"><span id="status" role="status">Loading example…</span><small id="size"></small></div>
+      </section>
+      <section class="preview" aria-labelledby="preview-heading">
+        <div class="bar"><h2 id="preview-heading">App preview</h2><small>Sample data</small></div>
+        <p id="empty">Waiting for a valid manifest.</p>
+        <div id="app" hidden>
+          <svg class="coast" viewBox="0 0 500 145" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <linearGradient id="sky" x2="0" y2="1"><stop stop-color="var(--sky)"/><stop offset=".7" stop-color="var(--horizon)"/></linearGradient>
+              <linearGradient id="sea" x2="0" y2="1"><stop stop-color="var(--water)"/><stop offset="1" stop-color="#163a49"/></linearGradient>
+              <path id="leaf" d="M0 0Q22-25 57 9L43 3l3 5-14-8 3 5-14-7 2 4-13-4Z"/>
+              <g id="palm" fill="currentColor">
+                <path d="M-2 0q32 66 19 130h14Q39 65 2 0Z"/>
+                <use href="#leaf"/><use href="#leaf" transform="rotate(36)"/><use href="#leaf" transform="rotate(75) scale(.74)"/>
+                <use href="#leaf" transform="scale(-1 1)"/><use href="#leaf" transform="scale(-1 1) rotate(42)"/>
+                <use href="#leaf" transform="rotate(-38) scale(.82)"/><use href="#leaf" transform="scale(-1 1) rotate(-51) scale(.75)"/>
+              </g>
+            </defs>
+            <rect width="500" height="145" fill="url(#sky)"/>
+            <circle cx="304" cy="72" r="39" fill="var(--sun)"/>
+            <path fill="#fff" opacity=".38" d="M50 57h165l-16-2-7-4-26 1-17-4-12 2-6 4zm173 17h139l-43-2-55-1zm103-39h113l-38-6-30 2Z"/>
+            <path fill="#233546" opacity=".42" d="m0 78 66 4 34-9 29 7 23-2 12 6 76 8 11 6H0Zm500-6-34-2-16 8-21 1-17 4-13-3-41 11-36 5h178Z"/>
+            <rect y="94" width="500" height="51" fill="url(#sea)"/>
+            <path fill="var(--sun)" opacity=".77" d="M261 94h86l-43 3 22 2-72 2 28-3zm13 10h75l-60 2zm-17 7 64-1-13 2zm10 4h35l-17 2zm33 6h-33l5-2z"/>
+            <path d="M0 104h65m37-4h41m14 12h88m102-11h32m-24 12h59m-260 8h37" stroke="white" opacity=".5"/>
+            <g fill="none" stroke="#344957" stroke-width="1.5"><path d="M219 32q5-2 9 4 3-6 9-4m27-11q4-1 7 3 3-4 7-3"/></g>
+            <g color="#143446"><use href="#palm" transform="translate(84 66) scale(.5)"/><use href="#palm" transform="translate(397 81) scale(.43)"/></g>
+            <path fill="#102635" d="M0 83q64 14 120 28l93 34H0zm500 6q-54 13-108 20l-151 36h259Z"/>
+            <g color="#0b2131"><use href="#palm" transform="translate(33 23) scale(1.17)"/><use href="#palm" transform="translate(445 36) scale(1.08)"/></g>
+            <path fill="#425665" d="M178 145q-25-15 198-35-173 22-89 35Z"/>
+            <path fill="none" stroke="#ffd697" stroke-width="2" stroke-dasharray="20 8" d="M226 145q-42-16 133-33"/>
+          </svg>
+          <div class="body">
+            <div class="identity">
+              <svg aria-hidden="true"><use id="symbol" href="#car"/></svg>
+              <div><h3 id="name"></h3><small id="address"></small></div>
+            </div>
+            <p id="description"></p>
+            <dl id="metrics"></dl>
+            <div id="actions"></div>
+          </div>
+          <div class="footer"><span id="staged" role="status"></span><button id="clear">Reset actions</button></div>
+        </div>
+      </section>
+    </div>
+    <details><summary>Supported values</summary><dl id="options"></dl></details>
+    <noscript>This local demo needs JavaScript.</noscript>
+  </main>
+  <dialog aria-labelledby="review" aria-describedby="effect">
+    <h2 id="review">Review action</h2>
+    <p id="effect"></p>
+    <p>This change stays in the demo. No save or account is connected.</p>
+    <form method="dialog"><button value="cancel" autofocus>Cancel</button><button value="stage" class="primary">Stage action</button></form>
+  </dialog>
+</body>
+</html>

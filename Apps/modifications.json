@@ -1,0 +1,194 @@
+{
+  "id": "modifications",
+  "label": "Mods",
+  "color": "#9cd6ff",
+  "description": "Shortcuts, packs, world settings",
+  "title": "Switchboard",
+  "domain": "switchboard.vice",
+  "keywords": "world time packs ability",
+  "guide": [
+    {
+      "id": "pack-map",
+      "target": "fog",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff",
+        "Vice"
+      ],
+      "title": "Map reveal package",
+      "detail": "Preview the mapped percentage in Switchboard. Waypoint shares the same change."
+    },
+    {
+      "id": "pack-weapons",
+      "target": "all-weapons",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff",
+        "Vice"
+      ],
+      "title": "All supported weapons",
+      "detail": "Preview a package for both characters. Individual workbench changes and weapon orders block this package."
+    },
+    {
+      "id": "pack-refuel",
+      "target": "refuel",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Refuel fleet",
+      "detail": "Top up eligible fuel tanks together. Remove individual fuel or replacement orders first."
+    },
+    {
+      "id": "pack-care",
+      "target": "care",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Health and armour package",
+      "detail": "Review both characters together. Skill levels and criminal profiles stay unchanged."
+    },
+    {
+      "id": "pack-abilities",
+      "target": "meters",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Special abilities",
+      "detail": "Refill current meters for both characters without changing capacity."
+    },
+    {
+      "id": "pack-max",
+      "target": "Packages",
+      "status": "Roadmap",
+      "sources": [
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Max all player upgrades",
+      "detail": "A combined upgrade needs verified limits. Gyms, missed events, permanent profile changes and codes stay separate."
+    },
+    {
+      "id": "time",
+      "target": "World clock",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "World clock",
+      "detail": "Set the in-game time of day without changing the date."
+    },
+    {
+      "id": "radio",
+      "target": "Radio",
+      "status": "Preview",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Radio stations and music",
+      "detail": "Review eligible station changes or unlock The Vault Radio separately."
+    },
+    {
+      "id": "contacts",
+      "target": "Phone",
+      "status": "Preview",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Phone contacts",
+      "detail": "Choose a phone to restore removed contacts or add missing numbers. A listing alone cannot trigger a call."
+    },
+    {
+      "id": "game-news",
+      "target": "Phone",
+      "status": "Preview",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "In-game news",
+      "detail": "Mark published articles read on the phone while keeping future stories hidden."
+    },
+    {
+      "id": "social",
+      "target": "Phone",
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Social posts and messages",
+      "detail": "Hidden posts, future articles and message histories depend on story events."
+    },
+    {
+      "id": "stats",
+      "target": "Statistics",
+      "status": "Read-only",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Save statistics",
+      "detail": "Search sample stats by name or ID. Unknown values stay visible."
+    },
+    {
+      "id": "max-stats",
+      "target": "Statistics",
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Max all stats",
+      "detail": "Raising every bounded stat needs linked skill, time and progress checks."
+    },
+    {
+      "id": "raw",
+      "target": "Statistics",
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "All stats and raw save data",
+      "detail": "Arbitrary stat, JSON, key, number and flag edits can damage saves and are unavailable."
+    },
+    {
+      "id": "code-unlocks",
+      "target": "Codes",
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Code discovery",
+      "detail": "Changing code flags for a selected save, autosave, Continue or every slot is disabled because it can reset prerequisite counters."
+    },
+    {
+      "id": "codes",
+      "target": "Codes",
+      "status": "Read-only",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Codes",
+      "detail": "Search the D-pad sequences. Unlocking cheat codes can reset prerequisites or affect several slots, so no code is applied."
+    }
+  ]
+}

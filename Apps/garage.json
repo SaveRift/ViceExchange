@@ -1,0 +1,251 @@
+{
+  "id": "garage",
+  "label": "My Garage",
+  "color": "#7cdcff",
+  "description": "Manage, swap and customize vehicles",
+  "title": "My Garage",
+  "domain": "garage.vice",
+  "keywords": "swap remove replace customize police livery paint trunk tires fuel service custom plates",
+  "guide": [
+    {
+      "id": "parking",
+      "target": null,
+      "status": "Read-only",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Owned vehicles and parking",
+      "detail": "Slide through garage and Scooter Bros slots. Use − to remove a vehicle or cancel an incoming delivery."
+    },
+    {
+      "id": "delivery",
+      "target": null,
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Update a pending delivery",
+      "detail": "Select an incoming vehicle to change its location, plate, paint or performance settings."
+    },
+    {
+      "id": "trade-spaces",
+      "target": "8f-drafter",
+      "status": "Preview",
+      "sources": [
+        "Vice"
+      ],
+      "title": "Swap parking spots",
+      "detail": "Open Swap and pick another vehicle in My Garage to trade locations while keeping both trunks."
+    },
+    {
+      "id": "remove-vehicle",
+      "target": "8f-drafter",
+      "status": "Preview",
+      "sources": [
+        "Vice"
+      ],
+      "title": "Remove a vehicle",
+      "detail": "Review the vehicle and its cargo before staging removal. Motor pool vehicles stay protected."
+    },
+    {
+      "id": "move",
+      "target": "8f-drafter",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Move to a free bay",
+      "detail": "Open Delivery and select an available parking spot."
+    },
+    {
+      "id": "service",
+      "target": "8f-drafter",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Refuel and repair",
+      "detail": "Fill the tank, repair the body and engine or stage both as one service."
+    },
+    {
+      "id": "plate",
+      "target": "8f-drafter",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff",
+        "Vice"
+      ],
+      "title": "License plates",
+      "detail": "Choose from 94 plate designs and set up to eight characters in Port Leonida or My Garage."
+    },
+    {
+      "id": "studio",
+      "target": "8f-drafter",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Paint and finishes",
+      "detail": "Use the pencil at Port Leonida or Customize in My Garage. Choose a build preset, paint and finish. Some wraps and trim can differ."
+    },
+    {
+      "id": "body-kit",
+      "target": "8f-drafter",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Wheels and body parts",
+      "detail": "Try Studio options for rims, bodywork, lights, interior or suspension."
+    },
+    {
+      "id": "performance",
+      "target": "8f-drafter",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Engine, turbo and transmission",
+      "detail": "Under Performance, compare sample upgrades including the experimental level 4 engine."
+    },
+    {
+      "id": "nitrous",
+      "target": "schafter-v12",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Nitrous",
+      "detail": "Open Performance on the Schafter V12 to preview the nitrous option."
+    },
+    {
+      "id": "protection",
+      "target": "8f-drafter",
+      "status": "Preview",
+      "sources": [
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Vehicle protection",
+      "detail": "Choose reinforced glass in Performance. In-game protection and tint compatibility are unverified."
+    },
+    {
+      "id": "police",
+      "target": "standout-police-tempesta",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Police equipment",
+      "detail": "Open Customize → Police on the Tempesta to try a livery, lightbar or siren."
+    },
+    {
+      "id": "trunks",
+      "target": "8f-drafter",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Trunk bags",
+      "detail": "Add or remove a bag and change quantities within the sample trunk capacity."
+    },
+    {
+      "id": "fleet",
+      "target": "fleet",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Fleet service",
+      "detail": "Choose eligible sample cars and review bulk repairs, tank fills, plate designs or Sport upgrades."
+    },
+    {
+      "id": "fleet-admin",
+      "target": null,
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Manage vehicle records",
+      "detail": "Phone app order, registration batches, bulk deletion and property changes need checks for each car."
+    },
+    {
+      "id": "tracker",
+      "target": null,
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Remove a vehicle tracker",
+      "detail": "The Schutzen experiment cannot establish safe removal on other models."
+    },
+    {
+      "id": "parts-swap",
+      "target": null,
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Donor parts and handling",
+      "detail": "Cross-model swaps, performance estimates, handling changes, and armed equipment need per-model validation."
+    },
+    {
+      "id": "studio-extras",
+      "target": null,
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Advanced Studio effects",
+      "detail": "Chameleon paint, stickers, stacked liveries, window tint, glitch presets and roulette are unavailable."
+    },
+    {
+      "id": "vehicle-share",
+      "target": null,
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Share a vehicle preset",
+      "detail": "SGP1, SGP2 and SGP3 build codes, saved custom presets and local HD model imports are unavailable."
+    },
+    {
+      "id": "trunk-rebuild",
+      "target": null,
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Create a missing trunk",
+      "detail": "Adding storage or expanding a trunk requires a verified layout and capacity."
+    }
+  ]
+}

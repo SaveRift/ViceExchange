@@ -1,0 +1,88 @@
+{
+  "id": "collectibles",
+  "label": "Supplies",
+  "color": "#ffbf24",
+  "description": "Inventory, tools, valuables and pocket items",
+  "title": "Sahara Supplies",
+  "domain": "sahara.vice",
+  "keywords": "sahara inventory pocket items lost property first aid supplies valuables kits backpack",
+  "guide": [
+    {
+      "id": "consumables",
+      "target": "Pockets",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Pockets and consumables",
+      "detail": "Change individual quantities or review a refill of eligible items for one character."
+    },
+    {
+      "id": "supply-swap",
+      "target": "Pockets",
+      "status": "Preview",
+      "sources": [
+        "Vice"
+      ],
+      "title": "Swap supplies",
+      "detail": "Open Your items in Sahara Supplies and exchange an item for another one within the available space."
+    },
+    {
+      "id": "tools",
+      "target": "Tools",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Tools and equipment",
+      "detail": "Filter missing or carried items. Check the difference between unlocked and usable before adding one."
+    },
+    {
+      "id": "inventory-batch",
+      "target": "Tools",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Fill selected supplies",
+      "detail": "Choose a character and use Recharge on one item or Recharge all for eligible carried supplies. Filter by department to narrow a refill."
+    },
+    {
+      "id": "valuables",
+      "target": "Valuables",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Vice"
+      ],
+      "title": "Valuables",
+      "detail": "Inspect and adjust sample valuables separately from money and collectibles."
+    },
+    {
+      "id": "safehouse",
+      "target": "Safehouse",
+      "status": "Preview",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Safehouse supplies",
+      "detail": "Review the sample stock and adjust available quantities."
+    },
+    {
+      "id": "item-codes",
+      "target": "Tools",
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Item codes and inventory space",
+      "detail": "Custom item codes, unknown quantities and unlocking arbitrary flags need inventory slot and item checks."
+    }
+  ]
+}

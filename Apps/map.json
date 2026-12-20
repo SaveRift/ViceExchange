@@ -1,0 +1,85 @@
+{
+  "id": "map",
+  "label": "Map",
+  "color": "#71e5e9",
+  "description": "Teleport, fog of war, discovery",
+  "title": "Waypoint",
+  "domain": "waypoint.vice",
+  "keywords": "stunts properties landmarks fog collectibles teleport location gps coordinates travel",
+  "guide": [
+    {
+      "id": "map",
+      "target": null,
+      "status": "Read-only",
+      "sources": [
+        "Save Garage",
+        "Vice"
+      ],
+      "title": "Explore Leonida",
+      "detail": "Pan and zoom Waypoint, switch map styles and search save spots, shops, vehicle spawns and activity locations."
+    },
+    {
+      "id": "map-checklist",
+      "target": "Collectibles",
+      "status": "Read-only",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Find missing collectibles",
+      "detail": "Filter location markers by status and open a linked entry in The Record."
+    },
+    {
+      "id": "teleport",
+      "target": null,
+      "status": "Preview",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Teleport a character",
+      "detail": "Choose a marker or click the map, check the landing point and stage one destination for Lucia or Jason."
+    },
+    {
+      "id": "coordinates",
+      "target": null,
+      "status": "Preview",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Custom coordinates",
+      "detail": "Enter X and Y, then check the street level, upper level or custom Z height. Bridges and water can affect the landing."
+    },
+    {
+      "id": "map-fog",
+      "target": null,
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff",
+        "Vice"
+      ],
+      "title": "Unlock map",
+      "detail": "Reveal fog of war in the sample without moving the player or granting discoveries."
+    },
+    {
+      "id": "map-region",
+      "target": null,
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Leave one region covered",
+      "detail": "Partial reveals for The Goodtime State require individual region records and linked island checks."
+    },
+    {
+      "id": "map-3d",
+      "target": null,
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "3D and satellite map",
+      "detail": "Waypoint uses a flat map with elevation data. Tilted buildings and satellite textures are unavailable."
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": "outfits",
+  "label": "Wardrobe",
+  "color": "#fc9ae6",
+  "description": "Looks, clothing, custom outfits",
+  "title": "After Hours",
+  "domain": "afterhours.vice",
+  "keywords": "clothes barber tattoos looks 3d viewer clothing hair fashion rendered",
+  "guide": [
+    {
+      "id": "story-outfits",
+      "target": "Outfits",
+      "status": "Read-only",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Outfit collections",
+      "detail": "Browse complete looks, story outfits and chapter references for each character."
+    },
+    {
+      "id": "dressing-room",
+      "target": "Outfits",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Vice"
+      ],
+      "title": "3D fitting room",
+      "detail": "Filter to 3D only to try supported sets. Other garments use photos or swatches."
+    },
+    {
+      "id": "clothing",
+      "target": "Clothing",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Clothing and accessories",
+      "detail": "Filter by category, ownership, missing pieces or staged items. Add an eligible piece to the closet."
+    },
+    {
+      "id": "layers",
+      "target": "Clothing",
+      "status": "Preview",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Build an outfit",
+      "detail": "Try on and take off individual pieces. The fitting room names any layer a new piece would replace."
+    },
+    {
+      "id": "add-missing",
+      "target": "Clothing",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Add missing clothing",
+      "detail": "Review eligible pieces in a filtered batch. Owned, reserved and staged items are skipped."
+    },
+    {
+      "id": "garment-import",
+      "target": "Clothing",
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Merge garments from another save",
+      "detail": "Copying compatible pieces separately from a saved outfit needs verified source and destination wardrobes."
+    },
+    {
+      "id": "wear-states",
+      "target": "Clothing",
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Special clothing options",
+      "detail": "Item drops, equip by hash or item code, wear states, tucking, props and forced story clothing need individual checks."
+    },
+    {
+      "id": "outfit-slots",
+      "target": "Outfits",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Save or replace an outfit",
+      "detail": "Name a fitting, review missing pieces and choose a free or replaceable slot. The worn outfit stays protected."
+    },
+    {
+      "id": "delete-outfit",
+      "target": "Saved",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Remove a saved outfit",
+      "detail": "Choose a removable combination under Saved. The wardrobe keeps its garments."
+    },
+    {
+      "id": "looks",
+      "target": "Saved",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "My looks",
+      "detail": "Keep a named fitting for the current character and try it again."
+    },
+    {
+      "id": "outfit-share",
+      "target": "Saved",
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Share and import outfits",
+      "detail": "Outfit codes, SG2, JSON libraries and cross-save copies are unavailable. Hidden and reserved slots need protection."
+    },
+    {
+      "id": "salon",
+      "target": "Salon",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Barber and salon",
+      "detail": "Preview haircuts and hair colors, Lucia’s makeup or Jason’s beard and beard color."
+    },
+    {
+      "id": "tattoos",
+      "target": "Salon",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Tattoos and eye color",
+      "detail": "Review a tattoo design or experimental eye option. Placement and rendering are unverified."
+    },
+    {
+      "id": "wardrobe-order",
+      "target": "Clothing",
+      "status": "Roadmap",
+      "sources": [
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Repair clothing order",
+      "detail": "Reordering a merged wardrobe requires explicit review of the original and donor clothing lists."
+    },
+    {
+      "id": "manicure",
+      "target": "Salon",
+      "status": "Preview",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Nail colors",
+      "detail": "Try a manicure swatch for Lucia, save it in My looks or stage the color. Nails have no 3D preview."
+    },
+    {
+      "id": "nails",
+      "target": "Salon",
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Nails and piercings",
+      "detail": "Full nail styles, individual piercings and story hair presets need additional appearance checks."
+    },
+    {
+      "id": "character-studio",
+      "target": "Character",
+      "status": "Read-only",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff",
+        "Vice"
+      ],
+      "title": "Character studio",
+      "detail": "Inspect current appearance choices and find links to the salon and Double Take."
+    }
+  ]
+}

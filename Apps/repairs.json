@@ -1,0 +1,163 @@
+{
+  "id": "repairs",
+  "label": "Repairs",
+  "color": "#ff9494",
+  "description": "Bank repair, rewards, story recovery",
+  "title": "Fix Line",
+  "domain": "fixline.vice",
+  "keywords": "recovery ledger story call fix rewards",
+  "guide": [
+    {
+      "id": "fix-line",
+      "target": "story-lock",
+      "status": "Read-only",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Find a problem",
+      "detail": "Inspect sample symptoms in Fix Line. Opening the bank check on a fresh Save 8 draft can stage a removable repair."
+    },
+    {
+      "id": "bank-repair",
+      "target": "bank",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Vice"
+      ],
+      "title": "Repair unspendable money",
+      "detail": "Save 8 has a duplicate bank entry. The first check can stage a free ledger repair that keeps the balance."
+    },
+    {
+      "id": "registration",
+      "target": "registration",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Restore phone registration",
+      "detail": "List the police Tempesta on the phone without adding a second vehicle."
+    },
+    {
+      "id": "range-repair",
+      "target": "range",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Restore shooting range rewards",
+      "detail": "Save 8 has 42 gold medals and is missing Gold Plating, Urban Zebra and Griffin Range Adept."
+    },
+    {
+      "id": "style-repair",
+      "target": "style",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Restore magazine styles",
+      "detail": "Save 6 has the complete coastal set and a missing salon style."
+    },
+    {
+      "id": "call-repair",
+      "target": "call",
+      "status": "Preview",
+      "sources": [
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Recover a stalled story call",
+      "detail": "Save 3 has a race follow-up call stuck in the queue. Keep other story progress intact."
+    },
+    {
+      "id": "raul",
+      "target": "raul",
+      "status": "Read-only",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Raul’s call to Lucia",
+      "detail": "Check the exact requirements before Making Gainz. No sample meets all conditions."
+    },
+    {
+      "id": "inventory-repair",
+      "target": "inventory",
+      "status": "Preview",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Duplicate inventory entry",
+      "detail": "Save 3 includes an empty duplicate for Jason. Remove it without changing quantities."
+    },
+    {
+      "id": "piercings",
+      "target": "look",
+      "status": "Preview",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Piercings after a haircut",
+      "detail": "Save 6 includes stray records on Lucia. Clear them without changing the hairstyle."
+    },
+    {
+      "id": "story-lock",
+      "target": "story-lock",
+      "status": "Read-only",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Locked mission shop",
+      "detail": "Check Gear Up and Bird in the Hand restrictions. No sample is at the blocked prompt."
+    },
+    {
+      "id": "wardrobe-repair",
+      "target": "look",
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Repair body or wardrobe",
+      "detail": "Missing body parts, invisible outfits, corrupt slots and barber items need specific checks beyond the sample piercing repair."
+    },
+    {
+      "id": "stuck-hideout",
+      "target": "story-lock",
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Stalled gang hideout",
+      "detail": "Clearing a broken alert or resetting hideout completion needs an identified event and its original records."
+    },
+    {
+      "id": "variant-repair",
+      "target": "inventory",
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Restore missing weapon variants",
+      "detail": "Repairing stripped gun parts or variants after a crash requires the original inventory records."
+    },
+    {
+      "id": "progress-repair",
+      "target": "story-lock",
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Reapply progress",
+      "detail": "Rechecking Bret’s contact totals, gang operations and earned reward flags from an older editor needs the original data."
+    }
+  ]
+}

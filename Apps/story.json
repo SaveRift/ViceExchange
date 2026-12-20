@@ -1,0 +1,273 @@
+{
+  "id": "story",
+  "label": "Progress",
+  "color": "#bab9ff",
+  "description": "Missions, activities, compendium",
+  "title": "The Record",
+  "domain": "record.vice",
+  "keywords": "mission progress races range medals animals",
+  "guide": [
+    {
+      "id": "checklist",
+      "target": "Checklist",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "100% checklist",
+      "detail": "Inspect 35 objectives and increase eligible counters. Weighted or unidentified objectives stay locked."
+    },
+    {
+      "id": "bulk-records",
+      "target": "Activities",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Complete a group",
+      "detail": "Filter to an activity or collectible group and review eligible rows. A staged counter blocks its individual records."
+    },
+    {
+      "id": "missions",
+      "target": "Missions",
+      "status": "Read-only",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Mission guide",
+      "detail": "Look up chapter order and the current checkpoint. Earlier entries may include optional missions."
+    },
+    {
+      "id": "mission-export",
+      "target": "Missions",
+      "status": "Read-only",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Export a mission index",
+      "detail": "Download the filtered sample mission list as CSV or JSON. The export contains no save files."
+    },
+    {
+      "id": "story-data",
+      "target": "Missions",
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Mission indexes and story choices",
+      "detail": "The full mission biographies, 145 reference indexes, story branch edits and detailed save progress exports need verified records."
+    },
+    {
+      "id": "side-missions",
+      "target": "Side missions",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Side missions",
+      "detail": "Search by chapter and stage eligible side tasks. Main story decisions and rewards stay separate."
+    },
+    {
+      "id": "events",
+      "target": "Events",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Missed events",
+      "detail": "Restore a matching missed offer. The actual encounter still needs to be played."
+    },
+    {
+      "id": "activities",
+      "target": "Activities",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Activities",
+      "detail": "Choose from ten groups, including basketball, meditation, pool, mini golf, drone trials and arcade video games."
+    },
+    {
+      "id": "bret",
+      "target": "record-deck-1",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Bret’s target decks",
+      "detail": "Complete individual targets or review the group. Live contact page counters are unavailable."
+    },
+    {
+      "id": "race",
+      "target": "record-races-0",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Races",
+      "detail": "Inspect racing locations and stage individual results."
+    },
+    {
+      "id": "race-medals",
+      "target": "record-race-gold-1",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Race challenge medals",
+      "detail": "Raise a medal on an eligible challenge. Race wins alone do not grant underglow."
+    },
+    {
+      "id": "range-medals",
+      "target": "record-Griffin · Three point · Beginner",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Shooting range medals",
+      "detail": "Choose a course and tier at Griffin or Rodgers Ranch. Try Save 3 for incomplete courses."
+    },
+    {
+      "id": "collectibles",
+      "target": "Collectibles",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Collectible locations",
+      "detail": "Track flamingos, doubloons, meteorites, magazines, book swaps, murals, underwater discoveries, playlists, treasures and cars."
+    },
+    {
+      "id": "cards",
+      "target": "record-cards-0",
+      "status": "Preview",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Collectible cards",
+      "detail": "Mark found locations. Collecting sets and the card trophy still require play."
+    },
+    {
+      "id": "watches",
+      "target": "record-watches-0",
+      "status": "Preview",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Luxury watches",
+      "detail": "Review found locations separately from collecting gang hideout rewards."
+    },
+    {
+      "id": "stunts",
+      "target": "Stunts",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Stunts",
+      "detail": "Track stunt jumps, base jumps, under-bridge routes and knife flights individually."
+    },
+    {
+      "id": "scans",
+      "target": "Scans",
+      "status": "Read-only",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "WAiNK scan locations",
+      "detail": "Find landmarks, curiosities, sculptures, billboards and tags on the map. Individual scan progress is unknown."
+    },
+    {
+      "id": "compendium",
+      "target": "Compendium",
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Compendium",
+      "detail": "Mark animals, vehicles and weapons discovered. Inventory and ownership stay unchanged."
+    },
+    {
+      "id": "reward-ledger",
+      "target": "Rewards",
+      "status": "Read-only",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Earned rewards",
+      "detail": "Compare original range medals and magazine sets with the granted weapons, finishes, tattoos and styles."
+    },
+    {
+      "id": "gangs",
+      "target": "Checklist",
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Gang operations and hideouts",
+      "detail": "Clearing found operations, recovering watches and fixing stuck hideouts need encounter records beyond the counter."
+    },
+    {
+      "id": "robberies",
+      "target": "Checklist",
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Robberies, fencing and heists",
+      "detail": "Individual bank jobs, vaults, stickups, vehicle fencing, marked bills and heist preparation need more than a checklist tally."
+    },
+    {
+      "id": "randy",
+      "target": "Checklist",
+      "status": "Roadmap",
+      "sources": [
+        "Handoff"
+      ],
+      "title": "Randy’s wishlist",
+      "detail": "An export list counter cannot identify which vehicles Randy received. Per-car evidence is missing."
+    },
+    {
+      "id": "challenges",
+      "target": "Checklist",
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Challenge chains and shop introductions",
+      "detail": "Individual challenge flags, shop introductions and replaying a full set of progress awards need verified dependencies."
+    }
+  ]
+}

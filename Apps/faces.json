@@ -1,0 +1,66 @@
+{
+  "id": "faces",
+  "label": "Face Swap",
+  "color": "#deff75",
+  "description": "Change a face or player model",
+  "title": "Double Take",
+  "domain": null,
+  "keywords": "npc swap model swap hair faces appearance lucia jason player models",
+  "guide": [
+    {
+      "id": "portraits",
+      "target": null,
+      "status": "Read-only",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Cast and local residents",
+      "detail": "Search NPCs by name. Filter for available photos or 3D references."
+    },
+    {
+      "id": "face-swap",
+      "target": null,
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Twist It",
+        "Handoff"
+      ],
+      "title": "Face swap",
+      "detail": "Choose available appearance parts for Lucia or Jason. Conflicting barber changes need separate review."
+    },
+    {
+      "id": "model-swap",
+      "target": null,
+      "status": "Preview",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Full player model swap",
+      "detail": "Review the experimental warning before staging a character model. These swaps can prevent a real save from loading."
+    },
+    {
+      "id": "mandy",
+      "target": null,
+      "status": "Preview",
+      "sources": [
+        "Save Garage",
+        "Handoff"
+      ],
+      "title": "Mandy in the fitting room",
+      "detail": "Try Mandy on Lucia with a supported 3D outfit. Portrait availability and hairstyle previews vary."
+    },
+    {
+      "id": "npc-outfits",
+      "target": null,
+      "status": "Roadmap",
+      "sources": [
+        "Save Garage"
+      ],
+      "title": "Custom NPC clothing",
+      "detail": "Dressing other characters, importing arbitrary body codes and full HD model support require compatible pieces."
+    }
+  ]
+}
