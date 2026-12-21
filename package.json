@@ -10,6 +10,7 @@
     "test": "node --test",
     "mcp": "node tools/mcp.mjs",
     "preview": "node tools/preview.mjs",
-    "demo": "node tools/demo.mjs"
+    "demo": "node tools/demo.mjs",
+    "showcase": "node tools/showcase.mjs"
   }
 }

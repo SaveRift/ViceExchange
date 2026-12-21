@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="133" height="26" viewBox="0 0 133 26">
+<title>Language · English</title>
+<clipPath id="badge"><rect y="1" width="133" height="24" rx="5"/></clipPath>
+<g clip-path="url(#badge)">
+ <rect width="133" height="26" fill="#302c43"/>
+ <rect x="75" width="58" height="26" fill="#165b86"/>
+</g>
+<g fill="#fff" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12">
+ <text x="37.5" y="17">Language</text>
+ <text x="104" y="17" font-weight="bold">English</text>
+</g>
+</svg>

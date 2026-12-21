@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="102" height="26" viewBox="0 0 102 26">
+<title>Discord · Join</title>
+<clipPath id="badge"><rect y="1" width="102" height="24" rx="5"/></clipPath>
+<g clip-path="url(#badge)">
+ <rect width="102" height="26" fill="#302c43"/>
+ <rect x="61" width="41" height="26" fill="#515ccd"/>
+</g>
+<g fill="#fff" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12">
+ <text x="30.5" y="17">Discord</text>
+ <text x="81.5" y="17" font-weight="bold">Join</text>
+</g>
+</svg>

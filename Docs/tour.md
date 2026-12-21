@@ -1,14 +1,16 @@
 <p align="center"><a href="../README.md"><img src="../Demo/ve.png" alt="ViceExchange" width="56"></a></p>
 
-# ViceExchange on desktop and mobile
+# Explore the Exchange
 
 [Open ViceExchange](https://saverift.com/vice2) · [Back to the README](../README.md)
 
-[Choose a console](#choose-a-console) · [Home screen](#home-screen) · [All apps](#all-apps) · [ViceNet](#vicenet) · [Garage](#garage) · [Night Deposit](#night-deposit)
+[Lockscreen](#lockscreen) · [Home](#home) · [All apps](#all-apps) · [ViceNet](#vicenet) · [Garage](#garage) · [Finances](#finances)
 
 These screenshots use two sample saves. The desktop shows **Race Against Yago** in Chapter 3. The phone shows **Prepare for Vice City** in Chapter 2. Select a screen to see it at full size.
 
-## Choose a console
+<a name="choose-a-console"></a>
+
+## Lockscreen
 
 Start with PlayStation or Xbox. The chapter, mission and game-reported time help you pick the right save after signing in.
 
@@ -19,7 +21,9 @@ Start with PlayStation or Xbox. The chapter, mission and game-reported time help
 
 [Desktop](images/desktop-lock.jpg) · [Mobile](images/phone-lock.jpg)
 
-## Home screen
+<a name="home-screen"></a>
+
+## Home
 
 Check your progress and total funds at a glance. Hold an icon to rearrange your shortcuts. On mobile, swipe up between icons to open All apps.
 
@@ -54,7 +58,7 @@ Open the Internet app to browse local services. Try Port Leonida Exchange for ve
 
 ## Garage
 
-Choose a vehicle to service, customize or swap. The shortcut to Port Leonida Exchange takes you straight to the catalog.
+Find a vehicle by name or plate, then check its location and service options. The shortcut to Port Leonida Exchange takes you straight to the catalog.
 
 <p align="center">
   <a href="images/desktop-garage.jpg"><img src="images/desktop-garage.jpg" width="76%" alt="Garage with vehicle slots and service controls on desktop"></a>
@@ -63,9 +67,11 @@ Choose a vehicle to service, customize or swap. The shortcut to Port Leonida Exc
 
 [Desktop](images/desktop-garage.jpg) · [Mobile](images/phone-garage.jpg)
 
-## Night Deposit
+<a name="night-deposit"></a>
 
-Compare the current balance with your proposed amount for each wallet and the shared bank. Stage the balances to review them with your other changes.
+## Finances
+
+Open **Night Deposit** to compare the current balance with your proposed amount for each wallet and the shared bank. Stage the balances to review them with your other changes.
 
 <p align="center">
   <a href="images/desktop-money.jpg"><img src="images/desktop-money.jpg" width="76%" alt="Night Deposit with both wallets and the shared bank on desktop"></a>

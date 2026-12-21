@@ -13,15 +13,50 @@ test('each illustrated launcher opens its matching tour section',()=>{
   assert.ok(links.every(([,id])=>headings.includes(id)));
 });
 
-test('the published radio images carry the same dated numbers as the readable caption',()=>{
-  const [,summary]=read('README.md').match(/<!-- radio -->(.*?)<!-- \/radio -->/);
-  assert.match(summary,/in 28 days · Through \d{4}-\d{2}-\d{2} UTC/);
-  for(const name of ['radio','radio-mobile']){
-    const svg=read('Docs/images/'+name+'.svg');
-    assert.ok(svg.includes('<title>Repo Radio · '+summary+'</title>'));
-    const counts=svg.match(/automatic radio refreshes\. ([\d, ]+)\.<\/desc>/)[1].split(', ').map(Number);
-    assert.equal(counts.length,28);
-    assert.equal(counts.reduce((a,b)=>a+b),Number(summary.match(/(\d+) commits? in 28 days/)[1]));
+const screens=['lock','home','net','internet','garage','money'];
+
+test('the four banner variants pair each desktop click with the same phone app',()=>{
+  const markup=read('README.md');
+  for(const suffix of ['','-light','-mobile','-mobile-light']){
+    const path='Docs/images/mast'+suffix+'.svg';
+    const svg=read(path);
+    assert.ok(markup.includes('srcset="'+path+'"'));
+    assert.ok(markup.includes('"Docs/images/cover'+suffix+'.jpg"'));
+    assert.doesNotMatch(svg,/<script\b|<foreignObject\b|\bhref="(?!data:image\/|#)/i);
+    const apps=Array.from(svg.matchAll(/data-app="([a-z]+)"/g),([,app])=>app);
+    assert.deepEqual(apps,['garage','internet','money','garage','internet','money']);
+    assert.equal(svg.match(/class="pointer"/g)?.length,3);
+    assert.equal(svg.match(/class="tap"/g)?.length,6);
+  }
+});
+
+test('the README offers stills for every animated tour image',()=>{
+  const tags=read('README.md').match(/<(?:source|img)\b[^>]+>/g);
+  for(const name of [...screens.map(key=>'tile-'+key),'tour-mobile','tour-desktop']){
+    const animated=tags.filter(tag=>tag.includes(`"Docs/images/${name}.svg"`));
+    assert.ok(animated.length,name);
+    for(const tag of animated)assert.match(tag,/prefers-reduced-motion:\s*no-preference/);
+    const still=name.startsWith('tile-')?name+'-still.svg':name+'.jpg';
+    assert.ok(tags.some(tag=>tag.includes(`"Docs/images/${still}"`)&&!tag.includes('no-preference')),still);
+  }
+});
+
+test('both tour layouts loop through the same screens as the four-second tile highlights',()=>{
+  for(const [index,key] of screens.entries()){
+    const tile='Docs/images/tile-'+key;
+    const delay=index===0?0:index*4-24;
+    assert.ok(read(tile+'.svg').includes(`animation:select 24s ease-in-out ${delay}s infinite`),key);
+    assert.ok(!read(tile+'-still.svg').includes('animation:'),key);
+  }
+  for(const layout of ['desktop','mobile']){
+    const svg=read('Docs/images/tour-'+layout+'.svg');
+    for(const device of ['desktop','phone']){
+      const frames=svg.matchAll(new RegExp(`<image id="${device}-([a-z]+)"`,'g'));
+      assert.deepEqual(Array.from(frames,([,key])=>key),screens,`${layout} ${device} order`);
+      assert.ok(svg.includes(`animation:swipe-${device} 24s ease-in-out infinite`),`${layout} ${device} timing`);
+      const distance=svg.match(new RegExp(`<use xlink:href="#${device}-lock" x="([0-9.]+)"`))?.[1];
+      assert.ok(distance&&svg.includes(`100%{transform:translateX(-${distance}px)}`),`${layout} ${device} loop`);
+    }
   }
 });
 
