@@ -21,8 +21,7 @@ test('the four banner variants pair each desktop click with the same phone app',
   for(const suffix of ['','-light','-mobile','-mobile-light']){
     const path='Docs/images/mast'+suffix+'.svg';
     const svg=read(path);
-    assert.ok(markup.includes('srcset="'+endpoint+'header'+suffix+'.svg"'));
-    assert.ok(markup.includes('"'+endpoint+'header'+suffix+'-still.svg"'));
+    assert.ok(markup.includes('"'+endpoint+'header'+suffix+'.svg"'));
     assert.doesNotMatch(svg,/animation:sweep|class="shine"|id="prism"/);
     assert.doesNotMatch(svg,/<script\b|<foreignObject\b|\bhref="(?!data:image\/|#)/i);
     const apps=Array.from(svg.matchAll(/data-app="([a-z]+)"/g),([,app])=>app);
@@ -32,16 +31,18 @@ test('the four banner variants pair each desktop click with the same phone app',
   }
 });
 
-test('the README offers stills for every animated tour image',()=>{
+test('GitHub gets animated images by default, with stills reserved for print',()=>{
   const tags=read('README.md').match(/<(?:source|img)\b[^>]+>/g);
-  for(const name of [...screens.map(key=>'tile-'+key),'tour-mobile','tour-desktop']){
-    const base=name.startsWith('tile-')?'Docs/images/':endpoint;
-    const animated=tags.filter(tag=>tag.includes(`"${base}${name}.svg"`));
-    assert.ok(animated.length,name);
-    for(const tag of animated)assert.match(tag,/prefers-reduced-motion:\s*no-preference/);
-    const still=base+name+'-still.svg';
-    assert.ok(tags.some(tag=>tag.includes('"'+still+'"')&&!tag.includes('no-preference')),still);
+  const defaults=[endpoint+'header',endpoint+'tour-desktop',...screens.map(key=>'Docs/images/tile-'+key)];
+  for(const base of defaults){
+    assert.ok(tags.some(tag=>tag.startsWith('<img ')&&tag.includes(`src="${base}.svg"`)),base);
   }
+  const stills=tags.filter(tag=>tag.includes('-still.svg"'));
+  assert.equal(stills.length,defaults.length);
+  for(const tag of stills){
+    assert.match(tag,/^<source media="print"/);
+  }
+  assert.ok(tags.some(tag=>tag.includes(`srcset="${endpoint}tour-mobile.svg"`)));
 });
 
 test('both tour layouts loop through the same screens as the four-second tile highlights',()=>{

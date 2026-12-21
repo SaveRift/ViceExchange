@@ -1,13 +1,10 @@
 <p align="center">
   <a href="https://saverift.com/vice2"><picture>
-    <source media="(max-width: 680px) and (prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="https://saverift.com/api/vice/readme/header-mobile-light.svg">
-    <source media="(max-width: 680px) and (prefers-color-scheme: light)" srcset="https://saverift.com/api/vice/readme/header-mobile-light-still.svg">
-    <source media="(max-width: 680px) and (prefers-reduced-motion: no-preference)" srcset="https://saverift.com/api/vice/readme/header-mobile.svg">
-    <source media="(max-width: 680px)" srcset="https://saverift.com/api/vice/readme/header-mobile-still.svg">
-    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="https://saverift.com/api/vice/readme/header-light.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://saverift.com/api/vice/readme/header-light-still.svg">
-    <source media="(prefers-reduced-motion: no-preference)" srcset="https://saverift.com/api/vice/readme/header.svg">
-    <img src="https://saverift.com/api/vice/readme/header-still.svg" width="100%" alt="ViceExchange by SaveRift on desktop and mobile. Open the editor.">
+    <source media="print" srcset="https://saverift.com/api/vice/readme/header-light-still.svg">
+    <source media="(max-width: 680px) and (prefers-color-scheme: light)" srcset="https://saverift.com/api/vice/readme/header-mobile-light.svg">
+    <source media="(max-width: 680px)" srcset="https://saverift.com/api/vice/readme/header-mobile.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://saverift.com/api/vice/readme/header-light.svg">
+    <img src="https://saverift.com/api/vice/readme/header.svg" width="100%" alt="ViceExchange by SaveRift on desktop and mobile. Open the editor.">
   </picture></a>
 </p>
 
@@ -30,17 +27,16 @@ Find a ride at **Port Leonida Exchange**, give it a custom plate and top up Luci
 ## Explore the Exchange
 
 <p align="center">
-  <a href="Docs/tour.md#lockscreen"><picture><source media="(max-width: 680px) and (prefers-reduced-motion: no-preference)" width="33%" srcset="Docs/images/tile-lock.svg"><source media="(max-width: 680px)" width="33%" srcset="Docs/images/tile-lock-still.svg"><source media="(prefers-reduced-motion: no-preference)" srcset="Docs/images/tile-lock.svg"><img width="16.6%" src="Docs/images/tile-lock-still.svg" alt="Lockscreen"></picture></a><a href="Docs/tour.md#home"><picture><source media="(max-width: 680px) and (prefers-reduced-motion: no-preference)" width="33%" srcset="Docs/images/tile-home.svg"><source media="(max-width: 680px)" width="33%" srcset="Docs/images/tile-home-still.svg"><source media="(prefers-reduced-motion: no-preference)" srcset="Docs/images/tile-home.svg"><img width="16.6%" src="Docs/images/tile-home-still.svg" alt="Home"></picture></a><a href="Docs/tour.md#all-apps"><picture><source media="(max-width: 680px) and (prefers-reduced-motion: no-preference)" width="33%" srcset="Docs/images/tile-net.svg"><source media="(max-width: 680px)" width="33%" srcset="Docs/images/tile-net-still.svg"><source media="(prefers-reduced-motion: no-preference)" srcset="Docs/images/tile-net.svg"><img width="16.6%" src="Docs/images/tile-net-still.svg" alt="All apps"></picture></a><a href="Docs/tour.md#vicenet"><picture><source media="(max-width: 680px) and (prefers-reduced-motion: no-preference)" width="33%" srcset="Docs/images/tile-internet.svg"><source media="(max-width: 680px)" width="33%" srcset="Docs/images/tile-internet-still.svg"><source media="(prefers-reduced-motion: no-preference)" srcset="Docs/images/tile-internet.svg"><img width="16.6%" src="Docs/images/tile-internet-still.svg" alt="ViceNet"></picture></a><a href="Docs/tour.md#garage"><picture><source media="(max-width: 680px) and (prefers-reduced-motion: no-preference)" width="33%" srcset="Docs/images/tile-garage.svg"><source media="(max-width: 680px)" width="33%" srcset="Docs/images/tile-garage-still.svg"><source media="(prefers-reduced-motion: no-preference)" srcset="Docs/images/tile-garage.svg"><img width="16.6%" src="Docs/images/tile-garage-still.svg" alt="Garage"></picture></a><a href="Docs/tour.md#finances"><picture><source media="(max-width: 680px) and (prefers-reduced-motion: no-preference)" width="33%" srcset="Docs/images/tile-money.svg"><source media="(max-width: 680px)" width="33%" srcset="Docs/images/tile-money-still.svg"><source media="(prefers-reduced-motion: no-preference)" srcset="Docs/images/tile-money.svg"><img width="16.6%" src="Docs/images/tile-money-still.svg" alt="Finances"></picture></a>
+  <a href="Docs/tour.md#lockscreen"><picture><source media="print" srcset="Docs/images/tile-lock-still.svg"><source media="(max-width: 680px)" width="33%" srcset="Docs/images/tile-lock.svg"><img width="16.6%" src="Docs/images/tile-lock.svg" alt="Lockscreen"></picture></a><a href="Docs/tour.md#home"><picture><source media="print" srcset="Docs/images/tile-home-still.svg"><source media="(max-width: 680px)" width="33%" srcset="Docs/images/tile-home.svg"><img width="16.6%" src="Docs/images/tile-home.svg" alt="Home"></picture></a><a href="Docs/tour.md#all-apps"><picture><source media="print" srcset="Docs/images/tile-net-still.svg"><source media="(max-width: 680px)" width="33%" srcset="Docs/images/tile-net.svg"><img width="16.6%" src="Docs/images/tile-net.svg" alt="All apps"></picture></a><a href="Docs/tour.md#vicenet"><picture><source media="print" srcset="Docs/images/tile-internet-still.svg"><source media="(max-width: 680px)" width="33%" srcset="Docs/images/tile-internet.svg"><img width="16.6%" src="Docs/images/tile-internet.svg" alt="ViceNet"></picture></a><a href="Docs/tour.md#garage"><picture><source media="print" srcset="Docs/images/tile-garage-still.svg"><source media="(max-width: 680px)" width="33%" srcset="Docs/images/tile-garage.svg"><img width="16.6%" src="Docs/images/tile-garage.svg" alt="Garage"></picture></a><a href="Docs/tour.md#finances"><picture><source media="print" srcset="Docs/images/tile-money-still.svg"><source media="(max-width: 680px)" width="33%" srcset="Docs/images/tile-money.svg"><img width="16.6%" src="Docs/images/tile-money.svg" alt="Finances"></picture></a>
 </p>
 
 <p align="center">
   <a href="Docs/tour.md"><picture>
-    <source media="(max-width: 680px) and (prefers-reduced-motion: no-preference)" srcset="https://saverift.com/api/vice/readme/tour-mobile.svg">
-    <source media="(max-width: 680px)" srcset="https://saverift.com/api/vice/readme/tour-mobile-still.svg">
-    <source media="(prefers-reduced-motion: no-preference)" srcset="https://saverift.com/api/vice/readme/tour-desktop.svg">
-    <img src="https://saverift.com/api/vice/readme/tour-desktop-still.svg" width="100%" alt="Two sample saves on desktop and phone, from the lockscreen through ViceNet, Garage and Finances. Open the full screenshot gallery.">
+    <source media="print" srcset="https://saverift.com/api/vice/readme/tour-desktop-still.svg">
+    <source media="(max-width: 680px)" srcset="https://saverift.com/api/vice/readme/tour-mobile.svg">
+    <img src="https://saverift.com/api/vice/readme/tour-desktop.svg" width="100%" alt="Two sample saves on desktop and phone, from the lockscreen through ViceNet, Garage and Finances. Open the full screenshot gallery.">
   </picture></a><br>
-  <sub>Choose a tile to open that screen or <a href="Docs/tour.md">view all 12 screenshots</a>. Both devices use sample saves.</sub>
+  <sub>Choose a tile to open that screen or <a href="Docs/tour.md">view all 12 still screenshots</a>. Both devices use sample saves.</sub>
 </p>
 
 ## Open a story save
