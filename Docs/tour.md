@@ -6,7 +6,7 @@
 
 [Lockscreen](#lockscreen) · [Home](#home) · [All apps](#all-apps) · [ViceNet](#vicenet) · [Garage](#garage) · [Finances](#finances)
 
-These screenshots use two sample saves. The desktop shows **Race Against Yago** in Chapter 3. The phone shows **Prepare for Vice City** in Chapter 2. Select a screen to see it at full size.
+These screenshots use two sample saves. The desktop shows **Race Against Yago** in Chapter 3. The phone shows **Prepare for Vice City** in Chapter 2. The device clocks follow Miami time. Select a screen to see it at full size.
 
 <a name="choose-a-console"></a>
 
@@ -15,11 +15,11 @@ These screenshots use two sample saves. The desktop shows **Race Against Yago** 
 Start with PlayStation or Xbox. The chapter, mission and game-reported time help you pick the right save after signing in.
 
 <p align="center">
-  <a href="images/desktop-lock.jpg"><img src="images/desktop-lock.jpg" width="76%" alt="Lock screen with console choices on desktop"></a>
-  <a href="images/phone-lock.jpg"><img src="images/phone-lock.jpg" width="22%" alt="Lock screen with console choices on mobile"></a>
+  <a href="https://saverift.com/api/vice/readme/desktop-lock.svg"><img src="https://saverift.com/api/vice/readme/desktop-lock.svg" width="76%" alt="Lock screen with console choices on desktop"></a>
+  <a href="https://saverift.com/api/vice/readme/phone-lock.svg"><img src="https://saverift.com/api/vice/readme/phone-lock.svg" width="22%" alt="Lock screen with console choices on mobile"></a>
 </p>
 
-[Desktop](images/desktop-lock.jpg) · [Mobile](images/phone-lock.jpg)
+[Desktop](https://saverift.com/api/vice/readme/desktop-lock.svg) · [Mobile](https://saverift.com/api/vice/readme/phone-lock.svg)
 
 <a name="home-screen"></a>
 
@@ -28,11 +28,11 @@ Start with PlayStation or Xbox. The chapter, mission and game-reported time help
 Check your progress and total funds at a glance. Hold an icon to rearrange your shortcuts. On mobile, swipe up between icons to open All apps.
 
 <p align="center">
-  <a href="images/desktop-home.jpg"><img src="images/desktop-home.jpg" width="76%" alt="Home screen with app shortcuts, story progress and total funds on desktop"></a>
-  <a href="images/phone-home.jpg"><img src="images/phone-home.jpg" width="22%" alt="Home screen with app shortcuts, story progress and total funds on mobile"></a>
+  <a href="https://saverift.com/api/vice/readme/desktop-home.svg"><img src="https://saverift.com/api/vice/readme/desktop-home.svg" width="76%" alt="Home screen with app shortcuts, story progress and total funds on desktop"></a>
+  <a href="https://saverift.com/api/vice/readme/phone-home.svg"><img src="https://saverift.com/api/vice/readme/phone-home.svg" width="22%" alt="Home screen with app shortcuts, story progress and total funds on mobile"></a>
 </p>
 
-[Desktop](images/desktop-home.jpg) · [Mobile](images/phone-home.jpg)
+[Desktop](https://saverift.com/api/vice/readme/desktop-home.svg) · [Mobile](https://saverift.com/api/vice/readme/phone-home.svg)
 
 ## All apps
 

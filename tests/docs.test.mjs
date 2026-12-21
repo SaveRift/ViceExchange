@@ -13,6 +13,7 @@ test('each illustrated launcher opens its matching tour section',()=>{
   assert.ok(links.every(([,id])=>headings.includes(id)));
 });
 
+const endpoint='https://saverift.com/api/vice/readme/';
 const screens=['lock','home','net','internet','garage','money'];
 
 test('the four banner variants pair each desktop click with the same phone app',()=>{
@@ -20,8 +21,9 @@ test('the four banner variants pair each desktop click with the same phone app',
   for(const suffix of ['','-light','-mobile','-mobile-light']){
     const path='Docs/images/mast'+suffix+'.svg';
     const svg=read(path);
-    assert.ok(markup.includes('srcset="'+path+'"'));
-    assert.ok(markup.includes('"Docs/images/cover'+suffix+'.jpg"'));
+    assert.ok(markup.includes('srcset="'+endpoint+'header'+suffix+'.svg"'));
+    assert.ok(markup.includes('"'+endpoint+'header'+suffix+'-still.svg"'));
+    assert.doesNotMatch(svg,/animation:sweep|class="shine"|id="prism"/);
     assert.doesNotMatch(svg,/<script\b|<foreignObject\b|\bhref="(?!data:image\/|#)/i);
     const apps=Array.from(svg.matchAll(/data-app="([a-z]+)"/g),([,app])=>app);
     assert.deepEqual(apps,['garage','internet','money','garage','internet','money']);
@@ -33,11 +35,12 @@ test('the four banner variants pair each desktop click with the same phone app',
 test('the README offers stills for every animated tour image',()=>{
   const tags=read('README.md').match(/<(?:source|img)\b[^>]+>/g);
   for(const name of [...screens.map(key=>'tile-'+key),'tour-mobile','tour-desktop']){
-    const animated=tags.filter(tag=>tag.includes(`"Docs/images/${name}.svg"`));
+    const base=name.startsWith('tile-')?'Docs/images/':endpoint;
+    const animated=tags.filter(tag=>tag.includes(`"${base}${name}.svg"`));
     assert.ok(animated.length,name);
     for(const tag of animated)assert.match(tag,/prefers-reduced-motion:\s*no-preference/);
-    const still=name.startsWith('tile-')?name+'-still.svg':name+'.jpg';
-    assert.ok(tags.some(tag=>tag.includes(`"Docs/images/${still}"`)&&!tag.includes('no-preference')),still);
+    const still=base+name+'-still.svg';
+    assert.ok(tags.some(tag=>tag.includes('"'+still+'"')&&!tag.includes('no-preference')),still);
   }
 });
 
@@ -72,5 +75,19 @@ test('the guides link to local files and use current manifest examples',()=>{
       const data=JSON.parse(block);
       if(!data.mcpServers)validateApp(data.manifest||data);
     }
+  }
+});
+
+test('the Explore gallery uses the same clock sources as the slides',()=>{
+  const tour=read('Docs/tour.md');
+  for(const device of ['phone','desktop'])for(const scene of ['lock','home']){
+    const path=device+'-'+scene+'.svg';
+    assert.ok(tour.includes('src="'+endpoint+path+'"'));
+    assert.ok(tour.includes('href="'+endpoint+path+'"'));
+    assert.ok(read('Docs/images/'+path).includes('class="watch"'));
+  }
+  for(const layout of ['desktop','mobile']){
+    const svg=read('Docs/images/tour-'+layout+'.svg');
+    assert.equal(svg.match(/class="watch"/g)?.length,6);
   }
 });

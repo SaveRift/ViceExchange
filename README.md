@@ -1,13 +1,13 @@
 <p align="center">
   <a href="https://saverift.com/vice2"><picture>
-    <source media="(max-width: 680px) and (prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="Docs/images/mast-mobile-light.svg">
-    <source media="(max-width: 680px) and (prefers-color-scheme: light)" srcset="Docs/images/cover-mobile-light.jpg">
-    <source media="(max-width: 680px) and (prefers-reduced-motion: no-preference)" srcset="Docs/images/mast-mobile.svg">
-    <source media="(max-width: 680px)" srcset="Docs/images/cover-mobile.jpg">
-    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="Docs/images/mast-light.svg">
-    <source media="(prefers-color-scheme: light)" srcset="Docs/images/cover-light.jpg">
-    <source media="(prefers-reduced-motion: no-preference)" srcset="Docs/images/mast.svg">
-    <img src="Docs/images/cover.jpg" width="100%" alt="ViceExchange by SaveRift on desktop and mobile. Open the editor.">
+    <source media="(max-width: 680px) and (prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="https://saverift.com/api/vice/readme/header-mobile-light.svg">
+    <source media="(max-width: 680px) and (prefers-color-scheme: light)" srcset="https://saverift.com/api/vice/readme/header-mobile-light-still.svg">
+    <source media="(max-width: 680px) and (prefers-reduced-motion: no-preference)" srcset="https://saverift.com/api/vice/readme/header-mobile.svg">
+    <source media="(max-width: 680px)" srcset="https://saverift.com/api/vice/readme/header-mobile-still.svg">
+    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="https://saverift.com/api/vice/readme/header-light.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://saverift.com/api/vice/readme/header-light-still.svg">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="https://saverift.com/api/vice/readme/header.svg">
+    <img src="https://saverift.com/api/vice/readme/header-still.svg" width="100%" alt="ViceExchange by SaveRift on desktop and mobile. Open the editor.">
   </picture></a>
 </p>
 
@@ -36,10 +36,10 @@ Find a ride at **Port Leonida Exchange**, give it a custom plate and top up Luci
 
 <p align="center">
   <a href="Docs/tour.md"><picture>
-    <source media="(max-width: 680px) and (prefers-reduced-motion: no-preference)" srcset="Docs/images/tour-mobile.svg">
-    <source media="(max-width: 680px)" srcset="Docs/images/tour-mobile.jpg">
-    <source media="(prefers-reduced-motion: no-preference)" srcset="Docs/images/tour-desktop.svg">
-    <img src="Docs/images/tour-desktop.jpg" width="100%" alt="Two sample saves on desktop and phone, from the lockscreen through ViceNet, Garage and Finances. Open the full screenshot gallery.">
+    <source media="(max-width: 680px) and (prefers-reduced-motion: no-preference)" srcset="https://saverift.com/api/vice/readme/tour-mobile.svg">
+    <source media="(max-width: 680px)" srcset="https://saverift.com/api/vice/readme/tour-mobile-still.svg">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="https://saverift.com/api/vice/readme/tour-desktop.svg">
+    <img src="https://saverift.com/api/vice/readme/tour-desktop-still.svg" width="100%" alt="Two sample saves on desktop and phone, from the lockscreen through ViceNet, Garage and Finances. Open the full screenshot gallery.">
   </picture></a><br>
   <sub>Choose a tile to open that screen or <a href="Docs/tour.md">view all 12 screenshots</a>. Both devices use sample saves.</sub>
 </p>
@@ -178,7 +178,7 @@ To share your app, copy [`vice.app.json`](Demo/road-trip/vice.app.json) to the r
 
 ### Play the header offline
 
-Run `npm run showcase` with Node.js 22.12+ and open the generated `Demo/showcase.html` in your browser. The phone and desktop show your local time, unlock after ten seconds and shuffle the app order each lap. The GitHub banner uses a running sample clock. For still images, enable reduced motion on your device.
+Run `npm run showcase` with Node.js 22.12+ and open the generated `Demo/showcase.html` in your browser. The desktop and phone unlock together after ten seconds. Pause the animation at any point or let the apps shuffle on each loop. Both devices use Miami time, including daylight saving changes. GitHub may cache the artwork, so the time on this page can lag behind the live preview.
 
 ## Work on ViceExchange
 

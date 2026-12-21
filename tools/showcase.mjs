@@ -2,7 +2,7 @@ import {readFileSync, writeFileSync} from 'node:fs';
 import {pathToFileURL} from 'node:url';
 
 // The GitHub images are script-free. This optional offline player uses the
-// same artwork, with a wall clock and a new visiting order on each unlock.
+// same artwork, with Miami time and a new visiting order on each unlock.
 export function showcase(){
   const artwork=['mast','mast-light','mast-mobile','mast-mobile-light'].map(name=>{
     const svg=readFileSync(new URL('../Docs/images/'+name+'.svg',import.meta.url),'utf8');
@@ -10,26 +10,36 @@ export function showcase(){
   });
   return `<style>
     #showcase svg{display:block;width:100%;height:auto}
-    @media(prefers-reduced-motion:reduce){#showcase *{animation:none!important}#showcase .hint{opacity:0}}
+    .player{position:relative;display:block}
+    #showcase{display:block}
+    #clock-toggle{position:absolute;right:6px;bottom:5px;z-index:1;background:#130e20ca;border:1px solid #ffffff42;color:#fff;cursor:pointer;padding:0;border-radius:50%;width:29px;height:29px;line-height:1}
+    #clock-toggle:focus-visible{outline:2px solid #fff}
+    .player[data-paused] .vex-banner *{animation-play-state:paused!important}
   </style>
-  <a href="https://saverift.com/vice2" id="showcase" aria-label="Open ViceExchange"></a>
+  <div class="player"><a href="https://saverift.com/vice2" id="showcase" aria-label="Open ViceExchange"></a><button id="clock-toggle" type="button" title="Pause animation" aria-label="Pause animation">Ⅱ</button></div>
   ${artwork.join('\n')}
   <script>
     const banner=document.getElementById('showcase');
+    const control=document.getElementById('clock-toggle');
+    control.onclick=()=>{
+      const paused=banner.parentElement.toggleAttribute('data-paused');
+      control.textContent=paused?'▶':'Ⅱ';
+      control.title=paused?'Play animation':'Pause animation';
+      control.setAttribute('aria-label',control.title);
+    };
     const narrow=matchMedia('(max-width:680px)'),light=matchMedia('(prefers-color-scheme:light)');
+    const timeZone='America/New_York';
+    const clock=new Intl.DateTimeFormat('en-US',{timeZone,hour12:true,hour:'numeric',minute:'2-digit'});
     let timer;
     function sync(){
       clearTimeout(timer);
       const now=new Date();
-      const time=now.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'}).split(/\\s/)[0];
-      for(const el of banner.querySelectorAll('.watch')){
-        el.querySelector('text').textContent=time;
-        const suffix=el.querySelector('text + text');
-        if(suffix)suffix.textContent=now.getHours()<12?'am':'pm';
-      }
-      for(const el of banner.querySelectorAll('.calendar,.cal-mini')){
+      const {hour,minute,dayPeriod}=Object.fromEntries(clock.formatToParts(now).map(part=>[part.type,part.value]));
+      for(const el of document.querySelectorAll('.watch .dial'))el.textContent=hour+':'+minute;
+      for(const el of document.querySelectorAll('.watch .period'))el.textContent=dayPeriod.toLowerCase();
+      for(const el of document.querySelectorAll('.calendar,.cal-mini')){
         const style=el.classList.contains('calendar')?'long':'short';
-        el.textContent=now.toLocaleDateString('en-US',{weekday:style,month:style,day:'numeric'});
+        el.textContent=now.toLocaleDateString('en-US',{timeZone,weekday:style,month:style,day:'numeric'});
       }
       timer=setTimeout(sync,60010-now.getSeconds()*1000-now.getMilliseconds());
     }
@@ -45,23 +55,12 @@ export function showcase(){
       const day=theme?theme==='light':light.matches;
       const id='mast'+(narrow.matches?'-mobile':'')+(day?'-light':'');
       banner.replaceChildren(document.getElementById(id).content.cloneNode(true));
-      for(const el of banner.querySelectorAll('.watch')){
-        const time=document.createElementNS('http://www.w3.org/2000/svg','text');
-        time.setAttribute('font-size','100');
-        time.setAttribute('font-weight',el.closest('.lock')?'300':'400');
-        time.setAttribute('letter-spacing','-5');
-        time.setAttribute('text-anchor','middle');
-        if(el.querySelector(':scope > text')){
-          time.setAttribute('text-anchor','end');
-          time.setAttribute('x','91');
-        }
-        el.querySelector('.dial').replaceWith(time);
-      }
       sync();
       shuffle();
       banner.querySelector('.desk .lock').addEventListener('animationiteration',shuffle);
     }
     render();
+    document.addEventListener('DOMContentLoaded',sync);
     for(const media of [narrow,light])media.addEventListener('change',render);
     new MutationObserver(render).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
     document.addEventListener('visibilitychange',sync);
@@ -74,7 +73,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark"><title>ViceExchange · SaveRift</title>
     <style>body{margin:0;min-height:100svh;display:grid;place-items:center;background:#0d1117}
-    @media(prefers-color-scheme:light){body{background:#fff}}#showcase{display:block;width:min(100%,1440px)}</style>
+    @media(prefers-color-scheme:light){body{background:#fff}}.player{width:min(100%,1440px)}</style>
     <body>${showcase()}</body></html>`);
   console.log('Open '+file.href);
 }
