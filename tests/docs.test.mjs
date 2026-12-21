@@ -23,6 +23,13 @@ test('the four banner variants pair each desktop click with the same phone app',
     const svg=read(path);
     assert.ok(markup.includes('"'+endpoint+'header'+suffix+'.svg"'));
     assert.doesNotMatch(svg,/animation:sweep|class="shine"|id="prism"/);
+    const departures=[...svg.matchAll(/class="jet"[^>]+animation-delay:([\d.-]+)s/g)].map(m=>Number(m[1]));
+    assert.equal(new Set(departures).size,3);
+    assert.match(svg,/\.jet\{animation:cross [^}]*infinite/);
+    if(suffix!=='-mobile'){
+      assert.match(svg,/class="rush"/);
+      assert.match(svg,/\.rush\{animation:dash [^}]*infinite/);
+    }
     assert.doesNotMatch(svg,/<script\b|<foreignObject\b|\bhref="(?!data:image\/|#)/i);
     const apps=Array.from(svg.matchAll(/data-app="([a-z]+)"/g),([,app])=>app);
     assert.deepEqual(apps,['garage','internet','money','garage','internet','money']);
