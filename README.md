@@ -37,7 +37,7 @@ Open a save to see your chapter, story progress and funds on a desktop or phone 
     <source media="(max-width: 680px)" srcset="Docs/images/radio-mobile.svg">
     <img width="100%" src="Docs/images/radio.svg" alt="Repo Radio, daily commit history and app directory counts. How to read the display.">
   </picture></a><br>
-  <sub><!-- radio -->9 apps · 5 websites · 6 commits in 28 days · Through 2026-12-21 UTC<!-- /radio --> · <a href="Docs/radio.md">About this chart</a></sub>
+  <sub><!-- radio -->9 apps · 5 websites · 7 commits in 28 days · Through 2026-12-21 UTC<!-- /radio --> · <a href="Docs/radio.md">About this chart</a></sub>
 </p>
 
 ## Open a story save

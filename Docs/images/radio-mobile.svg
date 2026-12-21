@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" viewBox="0 0 602 217" width="602" height="217">
-  <title>Repo Radio · 9 apps · 5 websites · 6 commits in 28 days · Through 2026-12-21 UTC</title>
-  <desc>Daily commits from oldest to newest, excluding automatic radio refreshes. 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 2.</desc>
+  <title>Repo Radio · 9 apps · 5 websites · 7 commits in 28 days · Through 2026-12-21 UTC</title>
+  <desc>Daily commits from oldest to newest, excluding automatic radio refreshes. 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 3.</desc>
   <defs>
     <linearGradient id="chrome" x2="0" y2="1">
       <stop stop-color="#ffb5ee"/><stop offset=".07" stop-color="#6d3d73"/><stop offset=".22" stop-color="#24162b"/><stop offset=".75" stop-color="#0c0814"/><stop offset=".94" stop-color="#482744"/><stop offset="1" stop-color="#fa3886"/>
@@ -50,7 +50,7 @@
     <rect x="288" y="62" width="7" height="2" rx="1" opacity="0.22"><title>3d earlier · 0</title></rect>
     <rect x="300" y="62" width="7" height="2" rx="1" opacity="0.22"><title>2d earlier · 0</title></rect>
     <rect x="312" y="30" width="7" height="34" rx="1" opacity="1"><title>1d earlier · 4</title></rect>
-    <rect x="324" y="46" width="7" height="18" rx="1" opacity="1"><title>2026-12-21 · 2</title></rect>
+    <rect x="324" y="38" width="7" height="26" rx="1" opacity="1"><title>2026-12-21 · 3</title></rect>
     </g>
     <pattern id="ruler" width="12" height="9" patternUnits="userSpaceOnUse"><path d="M4 2v5" stroke="#cfb6d8" stroke-opacity=".72"/></pattern>
   </defs>
@@ -84,7 +84,7 @@
     <g transform="translate(320 130) scale(.9 1)" text-anchor="middle">
     <g transform="translate(48 0)"><text y="34" font-size="29" font-weight="bold">9</text><text y="55" fill="#d8cfdf" font-size="14">Apps</text></g>
     <g transform="translate(144 0)"><text y="34" font-size="29" font-weight="bold">5</text><text y="55" fill="#d8cfdf" font-size="14">Websites</text></g>
-    <g transform="translate(240 0)"><text y="34" font-size="29" font-weight="bold">6</text><text y="55" fill="#d8cfdf" font-size="14">Commits</text></g>
+    <g transform="translate(240 0)"><text y="34" font-size="29" font-weight="bold">7</text><text y="55" fill="#d8cfdf" font-size="14">Commits</text></g>
     </g>
   </g>
 </svg>
