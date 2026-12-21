@@ -34,6 +34,7 @@ test('one directory entry per app and unique guide destinations',()=>{
 });
 
 test('an installed app has only declared fields and supported requests',()=>{
+  for(const {domain} of official)if(domain)assert.throws(()=>validateApp({...demo,id:domain}),domain);
   assert.deepEqual(validateApp(trip),demo);
   for(const listing of ['app','website','both'])assert.equal(validateApp({...demo,listing}).listing,listing);
   for(const patch of [{listing:null},{listing:'folder'},{id:'faceswap.vice'},{id:'chatvpt.vice'},{id:'chat-vpt.vice'},
