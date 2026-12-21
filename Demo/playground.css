@@ -24,7 +24,7 @@ header .wrap, .heading, .bar, .status, .footer, .identity, form, button, header 
 header .wrap, .heading, .footer, .status { justify-content:space-between }
 header .wrap { min-height:67px }
 header strong { font-size:19px; letter-spacing:-.7px }
-header svg { width:34px; color:var(--mint) }
+header img { border-radius:10px }
 .local, .status { font-size:13px; font-weight:550; color:var(--mint) }
 .local::before, #status::before {
   content:'';
