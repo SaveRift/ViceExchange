@@ -11,15 +11,14 @@
   </picture></a>
 </p>
 
-**[ViceExchange](https://saverift.com/vice2) is a free, browser-based editor for GTA VI story saves on PS5 and Xbox Series X|S.** Open a save and step into Leonida. On your computer you get a desktop with a browser and a taskbar. On your phone, swipe up to unlock a home screen with your chapter, progress and bank balance.
+**[ViceExchange](https://saverift.com/vice2) is a free, browser-based editor for GTA VI story saves on PS5 and Xbox X|S.** Open a save and step into Leonida. On your computer you get a desktop with a browser and a taskbar. On your phone, swipe up to unlock a home screen with your chapter, progress and bank balance.
 
 Find a ride at **Port Leonida Exchange**, give it a custom plate and top up Lucia’s wallet at **Night Deposit**. Every app works on the same save. Review the changes together, undo anything you don’t want and send the finished save back to your console.
 
 <p align="center">
-  <a href="#open-a-story-save"><img src="Docs/images/badge-platforms.svg" alt="Platforms · PS5 · Xbox Series X|S"></a>
+  <a href="#open-a-story-save"><img src="Docs/images/badge-platforms.svg" alt="Platforms · PS5 · Xbox X|S"></a>
   <a href="#on-your-phone"><img src="Docs/images/badge-language.svg" alt="Language · English"></a>
   <a href="https://saverift.com/vice2#app-store"><img src="Docs/images/badge-install.svg" alt="Web app · Install"></a>
-  <a href="#updates-and-support"><img src="Docs/images/badge-news.svg" alt="Updates · Vice Wire"></a>
   <a href="https://ko-fi.com/grandiose"><img src="Docs/images/badge-support.svg" alt="Ko-fi · Leave a tip"></a>
   <a href="https://discord.gg/4BM5zssWj2"><img src="Docs/images/badge-discord.svg" alt="Discord · Join"></a>
 </p>
@@ -48,7 +47,7 @@ Find a ride at **Port Leonida Exchange**, give it a custom plate and top up Luci
 
 | Start here | What you need |
 | --- | --- |
-| **Xbox Series X\|S** | Choose **Xbox**, sign in with Microsoft and select a story save from the cloud. |
+| **Xbox X\|S** | Choose **Xbox**, sign in with Microsoft and select a story save from the cloud. |
 | **PS5** | Sign in with PlayStation and run **SaveRift Bridge** on a Windows PC on the same network as your PS5. Choose **Load from PS5** or reopen a stored copy under **Previous saves**. SaveRift uses [GarlicSaves](https://garlicsaves.com/) for file conversion. |
 | **Manual import** | Open a decoded Xbox or PS5 ZIP up to 32 MB. Keep the matching original for the return transfer. |
 
