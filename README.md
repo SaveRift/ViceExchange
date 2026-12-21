@@ -1,42 +1,58 @@
-<h1 align="center">
-  <a href="https://saverift.com/vice2">
-    <picture>
-      <source media="(max-width: 600px)" srcset="Docs/images/cover-mobile.jpg">
-      <img src="Docs/images/cover.jpg" width="100%" alt="ViceExchange by SaveRift — GTA VI story save editor on desktop and mobile">
-    </picture>
-  </a>
-</h1>
-
 <p align="center">
-  <a href="https://saverift.com/vice2"><img src="Demo/ve.png" width="24" height="24" align="middle" alt="">&nbsp;<b>Open&nbsp;ViceExchange</b></a> &nbsp;·&nbsp;
-  <a href="Docs/tour.md">Screen&nbsp;tour</a> &nbsp;·&nbsp;
-  <a href="#install-an-app">Install&nbsp;an&nbsp;app</a> &nbsp;·&nbsp;
-  <a href="#run-the-playground">Build&nbsp;an&nbsp;app</a> &nbsp;·&nbsp;
-  <a href="Docs/mcp.md">MCP</a> &nbsp;·&nbsp;
-  <a href="CONTRIBUTING.md">Contribute</a>
+  <a href="https://saverift.com/vice2"><picture>
+    <source media="(max-width: 680px) and (prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="Docs/images/mast-mobile-light.svg">
+    <source media="(max-width: 680px) and (prefers-color-scheme: light)" srcset="Docs/images/cover-mobile-light.jpg">
+    <source media="(max-width: 680px) and (prefers-reduced-motion: no-preference)" srcset="Docs/images/mast-mobile.svg">
+    <source media="(max-width: 680px)" srcset="Docs/images/cover-mobile.jpg">
+    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="Docs/images/mast-light.svg">
+    <source media="(prefers-color-scheme: light)" srcset="Docs/images/cover-light.jpg">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="Docs/images/mast.svg">
+    <img src="Docs/images/cover.jpg" width="100%" alt="ViceExchange by SaveRift on desktop and mobile. Open the editor.">
+  </picture></a>
 </p>
 
-**ViceExchange** is a free, browser-based editor for **GTA VI story saves** on **PS5** and **Xbox Series X|S**. Open a save and you’ll land on a desktop or a phone set in Leonida. Your chapter, story progress and balances are right there on the home screen.
-
-Want a new ride? Find it on **Port Leonida Exchange**, choose a spot in **Garage**, then pick your paint and plate. You can change your bank balance in **Night Deposit** on the same visit. Review everything together in **Your changes** before sending it back to your console.
-
 <p align="center">
-  <a href="Docs/images/desktop-garage.jpg"><img src="Docs/images/desktop-garage.jpg" width="76%" alt="Desktop Garage showing vehicle slots, an Obey 8F Drafter and service options"></a>
-  <a href="Docs/images/phone-internet.jpg"><img src="Docs/images/phone-internet.jpg" width="22%" alt="ViceNet on a phone with a search field and local websites"></a>
+  <a href="https://saverift.com/vice2"><picture><source media="(max-width: 680px)" srcset="Docs/images/go-open-mobile.svg"><img width="25%" src="Docs/images/go-open.svg" alt="Open editor"></picture></a><a href="Docs/tour.md"><picture><source media="(max-width: 680px)" srcset="Docs/images/go-tour-mobile.svg"><img width="25%" src="Docs/images/go-tour.svg" alt="Screen tour"></picture></a><a href="#run-the-playground"><picture><source media="(max-width: 680px)" srcset="Docs/images/go-build-mobile.svg"><img width="25%" src="Docs/images/go-build.svg" alt="Build an app"></picture></a><a href="CONTRIBUTING.md"><picture><source media="(max-width: 680px)" srcset="Docs/images/go-contribute-mobile.svg"><img width="25%" src="Docs/images/go-contribute.svg" alt="Contribute"></picture></a>
 </p>
+
+**[ViceExchange](https://saverift.com/vice2) is a free GTA VI story save editor for PS5 and Xbox Series X|S.**<br>
+Open a save to see your chapter, story progress and funds on a desktop or phone set in Leonida.
+
+## Explore Leonida
+
 <p align="center">
-  <sub>Garage on desktop &nbsp;·&nbsp; ViceNet on mobile &nbsp;·&nbsp; Sample saves</sub><br>
-  <a href="Docs/tour.md"><b>See all 12 screenshots →</b></a>
+  <a href="Docs/tour.md#choose-a-console"><picture><source media="(max-width: 680px)" width="33%" srcset="Docs/images/tile-lock.svg"><img src="Docs/images/tile-lock.svg" width="16.6%" alt="Lock screen"></picture></a><a href="Docs/tour.md#home-screen"><picture><source media="(max-width: 680px)" width="33%" srcset="Docs/images/tile-home.svg"><img src="Docs/images/tile-home.svg" width="16.6%" alt="Home screen"></picture></a><a href="Docs/tour.md#all-apps"><picture><source media="(max-width: 680px)" width="33%" srcset="Docs/images/tile-net.svg"><img src="Docs/images/tile-net.svg" width="16.6%" alt="All apps"></picture></a><a href="Docs/tour.md#vicenet"><picture><source media="(max-width: 680px)" width="33%" srcset="Docs/images/tile-internet.svg"><img src="Docs/images/tile-internet.svg" width="16.6%" alt="ViceNet"></picture></a><a href="Docs/tour.md#garage"><picture><source media="(max-width: 680px)" width="33%" srcset="Docs/images/tile-garage.svg"><img src="Docs/images/tile-garage.svg" width="16.6%" alt="Garage"></picture></a><a href="Docs/tour.md#night-deposit"><picture><source media="(max-width: 680px)" width="33%" srcset="Docs/images/tile-money.svg"><img src="Docs/images/tile-money.svg" width="16.6%" alt="Finances in Night Deposit"></picture></a>
+</p>
+
+<p>
+  <a href="Docs/tour.md#garage"><picture>
+    <source media="(max-width: 680px)" srcset="Docs/images/garage-mobile.jpg">
+    <img width="100%" src="Docs/images/garage.jpg" alt="Garage on desktop and mobile with an Obey 8F Drafter selected in a sample save">
+  </picture></a><br>
+  <sub>Garage on desktop and mobile · Sample saves · <a href="Docs/tour.md">Tour all six screens</a></sub>
+</p>
+
+<p align="center">
+  <a href="Docs/radio.md"><picture>
+    <source media="(max-width: 680px)" srcset="Docs/images/radio-mobile.svg">
+    <img width="100%" src="Docs/images/radio.svg" alt="Repo Radio, daily commit history and app directory counts. How to read the display.">
+  </picture></a><br>
+  <sub><!-- radio -->9 apps · 5 websites · 6 commits in 28 days · Through 2026-12-21 UTC<!-- /radio --> · <a href="Docs/radio.md">About this chart</a></sub>
 </p>
 
 ## Open a story save
 
-| Platform | Getting started |
-| --- | --- |
-| **Xbox Series X\|S** | Choose **Xbox**, sign in with Microsoft and select a cloud save. Close the game, including Quick Resume, and let cloud sync finish before sending. |
-| **PlayStation 5** | Choose **PlayStation** and connect SaveRift Bridge on a Windows PC on the same network as your PS5. On a phone, follow the PC handoff. Use **Previous saves** for a stored copy or **Load from PS5** for a fresh one. |
+**Xbox Series X|S**<br>
+Choose **Xbox**, sign in with Microsoft and select a cloud save. Close the game, including Quick Resume, and let cloud sync finish before sending.
+
+**PlayStation 5**<br>
+Choose **PlayStation** and connect SaveRift Bridge on a Windows PC on the same network as your PS5. On a phone, follow the PC handoff. Use **Previous saves** for a stored copy or **Load from PS5** for a fresh one.
+
+Find a car on **Port Leonida Exchange**, choose a slot in **Garage**, then pick a paint color and plate. Set your balance in **Night Deposit**. Review the whole list in **Your changes** before sending it to your console.
 
 Keep an original backup. Check the destination slot before confirming a transfer. Available edits depend on the save you open.
+
+[Install an app](#install-an-app) · [Run the playground](#run-the-playground) · [Connect an assistant](Docs/mcp.md) · [Contribute](CONTRIBUTING.md)
 
 ## Install an app
 
