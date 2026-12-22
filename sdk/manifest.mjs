@@ -11,7 +11,7 @@ export const themes=Object.freeze(['coast','sunset','midnight']);
 export const listings=Object.freeze(['app','website','both']);
 export const maxBytes=16384;
 const fields=['schema','id','name','icon','theme','description','metrics','actions'];
-const reserved=new Set('admin settings security xbox psn ps5 playstation microsoft login saverift vice viceexchange chatvpt browser launcher home news vault store appstore developer community support kofi github garage faceswap portleonida locksnstock afterhours nightdeposit sahara switchboard laurels private wire account credits exchange health pulse waypoint record repairs fixline guide trophies market utilities all apps updates send import save'.split(' '));
+const reserved=new Set('admin settings security xbox psn ps5 playstation microsoft login saverift xenorift xenoriftnetwork vice viceexchange chatvpt browser launcher home news vault store appstore developer community support kofi github garage faceswap portleonida locksnstock afterhours nightdeposit sahara switchboard laurels private wire account credits exchange health pulse waypoint record repairs fixline guide trophies market utilities all apps updates send import save'.split(' '));
 export function validId(id){
   return typeof id==='string'&&/^[a-z0-9][a-z0-9-]{1,30}[a-z0-9]\.vice$/.test(id)&&!reserved.has(id.slice(0,-5).replaceAll('-',''));
 }

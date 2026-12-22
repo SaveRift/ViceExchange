@@ -71,7 +71,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const file=new URL('../Demo/showcase.html',import.meta.url);
   writeFileSync(file,`<!doctype html><html lang="en">
     <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="color-scheme" content="light dark"><title>ViceExchange · SaveRift</title>
+    <meta name="color-scheme" content="light dark"><title>ViceExchange by XenoRift</title>
     <style>body{margin:0;min-height:100svh;display:grid;place-items:center;background:#0d1117}
     @media(prefers-color-scheme:light){body{background:#fff}}.player{width:min(100%,1440px)}</style>
     <body>${showcase()}</body></html>`);

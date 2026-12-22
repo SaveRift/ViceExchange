@@ -4,11 +4,11 @@
     <source media="(max-width: 680px) and (prefers-color-scheme: light)" srcset="https://saverift.com/api/vice/readme/header-mobile-light.svg">
     <source media="(max-width: 680px)" srcset="https://saverift.com/api/vice/readme/header-mobile.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://saverift.com/api/vice/readme/header-light.svg">
-    <img src="https://saverift.com/api/vice/readme/header.svg" width="100%" alt="ViceExchange by SaveRift on desktop and mobile. Open the editor.">
+    <img src="https://saverift.com/api/vice/readme/header.svg" width="100%" alt="ViceExchange by XenoRift on desktop and mobile. Open the editor.">
   </picture></a>
 </p>
 
-**[ViceExchange](https://saverift.com/vice2) is a free, browser-based editor for GTA VI story saves on PS5 and Xbox X|S.** Open a save and step into Leonida. On your computer you get a desktop with a browser and a taskbar. On your phone, swipe up to unlock a home screen with your chapter, progress and bank balance.
+**[ViceExchange](https://saverift.com/vice2) by XenoRift is a free, browser-based editor for GTA VI story saves on PS5 and Xbox X|S.** Open a save and step into Leonida. On your computer you get a desktop with a browser and a taskbar. On your phone, swipe up to unlock a home screen with your chapter, progress and bank balance.
 
 Find a ride at **Port Leonida Exchange**, give it a custom plate and top up Lucia’s wallet at **Night Deposit**. Every app works on the same save. Review the changes together, undo anything you don’t want and send the finished save back to your console.
 
@@ -44,7 +44,7 @@ Find a ride at **Port Leonida Exchange**, give it a custom plate and top up Luci
 | Start here | What you need |
 | --- | --- |
 | **Xbox X\|S** | Choose **Xbox**, sign in with Microsoft and select a story save from the cloud. |
-| **PS5** | Sign in with PlayStation and run **SaveRift Bridge** on a Windows PC on the same network as your PS5. Choose **Load from PS5** or reopen a stored copy under **Previous saves**. SaveRift uses [GarlicSaves](https://garlicsaves.com/) for file conversion. |
+| **PS5** | Sign in with PlayStation and run **SaveRift Bridge** on a Windows PC on the same network as your PS5. Choose **Load from PS5** or reopen a stored copy under **Previous saves**. ViceExchange uses [GarlicSaves](https://garlicsaves.com/) for file conversion. |
 | **Manual import** | Open a decoded Xbox or PS5 ZIP up to 32 MB. Keep the matching original for the return transfer. |
 
 > [!IMPORTANT]
@@ -136,7 +136,7 @@ Check that SaveRift Bridge is running on the Windows PC and that both devices ar
 <details>
 <summary><strong>How do I report a problem?</strong></summary>
 
-Use **Issues & Feedback** in SaveRift. Include the platform, the action you took and the error code. Review any diagnostics before submitting. Keep save files, pairing codes and account information out of public issues and Discord.
+Sign in to ViceExchange and open **Settings → Report a bug**. Include the platform, the action you took and the error code. Review any diagnostics before submitting. Keep save files, pairing codes and account information out of public issues and Discord.
 
 </details>
 
@@ -197,7 +197,7 @@ node --test
 
 Open **News → Vice releases** in ViceExchange for shipped changes. **In development** covers upcoming work. Turn on notifications in News if you want release alerts.
 
-ViceExchange is free and maintained by one person. [Join the SaveRift Discord](https://discord.gg/4BM5zssWj2) · [Leave a tip on Ko-fi](https://ko-fi.com/grandiose) · [Follow the developer](https://github.com/ggrande) · [Report a security concern privately](SECURITY.md)
+ViceExchange is part of the XenoRift Network and is maintained by one developer. [Join the Discord](https://discord.gg/4BM5zssWj2) · [Leave a tip on Ko-fi](https://ko-fi.com/grandiose) · [Follow the developer](https://github.com/ggrande) · [Report a security concern privately](SECURITY.md)
 
 Thanks to [Save Garage](https://github.com/NotHGM/save-garage), [Twist It](https://github.com/Joshhooger/twist-it-gta) and [GarlicSaves](https://garlicsaves.com/).
 
