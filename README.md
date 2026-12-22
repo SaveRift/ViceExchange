@@ -44,10 +44,13 @@ Find a ride at **Port Leonida Exchange**, give it a custom plate and top up Luci
 | Start here | What you need |
 | --- | --- |
 | **Xbox X\|S** | Choose **Xbox**, sign in with Microsoft and select a story save from the cloud. |
-| **PS5** | At [vice.exchange](https://vice.exchange/), sign in with PlayStation and open **Stored saves** to edit a copy on your phone or computer. |
+| **PS5** | Open [vice.exchange](https://vice.exchange/) on Windows, choose **PlayStation** and connect **SaveRift Bridge 0.2.42** or later. Use **Find my PS5** to load from the console or **Previous saves** for a copy on this PC. |
 | **Manual import** | Open a decoded Xbox or PS5 ZIP up to 32 MB. Keep the matching original for the return transfer. |
 
-To copy a save from your PS5, run **SaveRift Bridge** on a Windows PC on the same network as your console. Open [saverift.com/vice2](https://saverift.com/vice2), sign in with the same linked account and choose **PlayStation → Load from PS5**. The transfer uses [GarlicSaves](https://garlicsaves.com/) for file conversion.
+Keep your PC and PS5 on the same network. Sign in to PlayStation, open the PS5 home screen and select **Load from PS5** in ViceExchange. The transfer uses [GarlicSaves](https://garlicsaves.com/) for file conversion.
+
+> [!TIP]
+> If you already use Bridge on another site, update it from the PlayStation import screen and connect it once on **vice.exchange**. Your existing account still works. The Windows installer is unsigned.
 
 > [!IMPORTANT]
 > Keep a backup before you send. A PS5 transfer can replace **all GTA VI saves for the selected player**. On Xbox, choose an empty slot when available to keep your original.
@@ -58,14 +61,13 @@ Expand **Your changes** to check the edits and destination. If you imported a ZI
 
 **Xbox** — Quit GTA VI, including Quick Resume, and let cloud sync finish. Check the destination slot, confirm **Send to Xbox** and wait for cloud verification.
 
-**PS5** — Finish the transfer on a Windows PC.
+**PS5 on Windows** — Keep the bridge running. Return to the PS5 home screen, choose **Send to PS5** from **Your changes**, review the destination and follow the Data Transfer prompts.
 
-1. At [vice.exchange](https://vice.exchange/), choose **Continue on PC → Save edited copy**.
-2. Run **SaveRift Bridge** and open [saverift.com/vice2](https://saverift.com/vice2) with the same linked account.
-3. Choose **PlayStation → Continue from phone**, even if you edited on a computer. Review the copy against the original.
-4. Return to the PS5 home screen, choose **Send to PS5** on your PC and follow the Data Transfer prompts.
+**PS5 on a phone** — Choose **Continue on PC → Save edited copy**. On Windows, sign in to [vice.exchange](https://vice.exchange/) with the same linked account and choose **PlayStation**. If you see **Resume editing**, choose **Browse saves**. Select **Continue from phone** and check the copy against the original before sending. This also works for older drafts that still show **Continue on PC**.
 
 ### On your phone
+
+To control a PS5 copy from your phone, open [vice.exchange/bridge](https://vice.exchange/bridge) on your Windows PC. Scan the QR code or enter the six-digit code on your phone. You can also open **Stored saves** on the phone without starting a new console transfer.
 
 Open the [App Store](https://vice.exchange/#app-store) in ViceExchange. For iPhone, open the link in Safari and choose **Share → Add to Home Screen**. On Android, use Chrome’s **Install app** or **Add to Home screen**. The Google Play link is for enrolled testers. The interface is in English.
 
@@ -135,7 +137,7 @@ Close GTA VI completely, let Xbox sync and refresh the save list. Compare the ga
 <details>
 <summary><strong>My PS5 or a previous copy is missing</strong></summary>
 
-At [vice.exchange](https://vice.exchange/), check your linked PlayStation account and choose **Refresh stored saves**. For a copy held on your PC, open [saverift.com/vice2](https://saverift.com/vice2) on that computer and check **Previous saves**.
+Check that you’re using the same linked PlayStation account on both devices. On your phone, choose **Refresh stored saves**. For a copy held on a PC, open [vice.exchange](https://vice.exchange/) on that computer and check **Previous saves**.
 
 If the console is missing, check that SaveRift Bridge is running on the Windows PC and that both devices are on the same network. Verify PlayStation sign-in on the console, return to its home screen and select **Find my PS5** on your PC.
 

@@ -17,14 +17,16 @@ test('each illustrated launcher opens its matching tour section',()=>{
 const endpoint='https://vice.exchange/api/vice/readme/';
 const screens=['lock','home','net','internet','garage','money'];
 
-test('the editor, samples and install links use ViceExchange, with Windows transfers on SaveRift',()=>{
+test('the editor, samples, install links and PC pairing stay on ViceExchange',()=>{
   const readme=read('README.md');
   for(const guide of [readme,read('Docs/tour.md')]){
     assert.ok(guide.includes('](https://vice.exchange/)'));
     assert.ok(guide.includes('](https://vice.exchange/?demo=1)'));
   }
   assert.ok(readme.includes('](https://vice.exchange/#app-store)'));
-  assert.ok(readme.includes('](https://saverift.com/vice2)'));
+  assert.ok(readme.includes('](https://vice.exchange/bridge)'));
+  assert.ok(readme.includes('SaveRift Bridge 0.2.42'));
+  assert.doesNotMatch(readme,/https:\/\/saverift\.com\/(?:vice2|bridge)/);
   assert.ok(showcase().includes('href="https://vice.exchange/"'));
 });
 
