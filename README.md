@@ -1,27 +1,27 @@
 <p align="center">
-  <a href="https://saverift.com/vice2"><picture>
-    <source media="print" srcset="https://saverift.com/api/vice/readme/header-light-still.svg">
-    <source media="(max-width: 680px) and (prefers-color-scheme: light)" srcset="https://saverift.com/api/vice/readme/header-mobile-light.svg">
-    <source media="(max-width: 680px)" srcset="https://saverift.com/api/vice/readme/header-mobile.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://saverift.com/api/vice/readme/header-light.svg">
-    <img src="https://saverift.com/api/vice/readme/header.svg" width="100%" alt="ViceExchange by XenoRift on desktop and mobile. Open the editor.">
+  <a href="https://vice.exchange/"><picture>
+    <source media="print" srcset="https://vice.exchange/api/vice/readme/header-light-still.svg">
+    <source media="(max-width: 680px) and (prefers-color-scheme: light)" srcset="https://vice.exchange/api/vice/readme/header-mobile-light.svg">
+    <source media="(max-width: 680px)" srcset="https://vice.exchange/api/vice/readme/header-mobile.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://vice.exchange/api/vice/readme/header-light.svg">
+    <img src="https://vice.exchange/api/vice/readme/header.svg" width="100%" alt="ViceExchange by XenoRift on desktop and mobile. Open the editor.">
   </picture></a>
 </p>
 
-**[ViceExchange](https://saverift.com/vice2) by XenoRift is a free, browser-based editor for GTA VI story saves on PS5 and Xbox X|S.** Open a save and step into Leonida. On your computer you get a desktop with a browser and a taskbar. On your phone, swipe up to unlock a home screen with your chapter, progress and bank balance.
+**[ViceExchange](https://vice.exchange/) by XenoRift is a free, browser-based editor for GTA VI story saves on PS5 and Xbox X|S.** Open a save and step into Leonida. On your computer you get a desktop with a browser and a taskbar. On your phone, swipe up to unlock a home screen with your chapter, progress and bank balance.
 
 Find a ride at **Port Leonida Exchange**, give it a custom plate and top up Lucia’s wallet at **Night Deposit**. Every app works on the same save. Review the changes together, undo anything you don’t want and send the finished save back to your console.
 
 <p align="center">
   <a href="#open-a-story-save"><img src="Docs/images/badge-platforms.svg" alt="Platforms · PS5 · Xbox X|S"></a>
   <a href="#on-your-phone"><img src="Docs/images/badge-language.svg" alt="Language · English"></a>
-  <a href="https://saverift.com/vice2#app-store"><img src="Docs/images/badge-install.svg" alt="Web app · Install"></a>
+  <a href="https://vice.exchange/#app-store"><img src="Docs/images/badge-install.svg" alt="Web app · Install"></a>
   <a href="https://ko-fi.com/grandiose"><img src="Docs/images/badge-support.svg" alt="Ko-fi · Leave a tip"></a>
   <a href="https://discord.gg/4BM5zssWj2"><img src="Docs/images/badge-discord.svg" alt="Discord · Join"></a>
 </p>
 
 <p align="center">
-  <a href="https://saverift.com/vice2"><picture><source media="(max-width: 680px)" srcset="Docs/images/go-open-mobile.svg"><img width="25%" src="Docs/images/go-open.svg" alt="Open editor"></picture></a><a href="Docs/tour.md"><picture><source media="(max-width: 680px)" srcset="Docs/images/go-tour-mobile.svg"><img width="25%" src="Docs/images/go-tour.svg" alt="Screen tour"></picture></a><a href="#run-the-playground"><picture><source media="(max-width: 680px)" srcset="Docs/images/go-build-mobile.svg"><img width="25%" src="Docs/images/go-build.svg" alt="Build an app"></picture></a><a href="CONTRIBUTING.md"><picture><source media="(max-width: 680px)" srcset="Docs/images/go-contribute-mobile.svg"><img width="25%" src="Docs/images/go-contribute.svg" alt="Contribute"></picture></a>
+  <a href="https://vice.exchange/"><picture><source media="(max-width: 680px)" srcset="Docs/images/go-open-mobile.svg"><img width="25%" src="Docs/images/go-open.svg" alt="Open editor"></picture></a><a href="Docs/tour.md"><picture><source media="(max-width: 680px)" srcset="Docs/images/go-tour-mobile.svg"><img width="25%" src="Docs/images/go-tour.svg" alt="Screen tour"></picture></a><a href="#run-the-playground"><picture><source media="(max-width: 680px)" srcset="Docs/images/go-build-mobile.svg"><img width="25%" src="Docs/images/go-build.svg" alt="Build an app"></picture></a><a href="CONTRIBUTING.md"><picture><source media="(max-width: 680px)" srcset="Docs/images/go-contribute-mobile.svg"><img width="25%" src="Docs/images/go-contribute.svg" alt="Contribute"></picture></a>
 </p>
 
 ## Explore the Exchange
@@ -32,9 +32,9 @@ Find a ride at **Port Leonida Exchange**, give it a custom plate and top up Luci
 
 <p align="center">
   <a href="Docs/tour.md"><picture>
-    <source media="print" srcset="https://saverift.com/api/vice/readme/tour-desktop-still.svg">
-    <source media="(max-width: 680px)" srcset="https://saverift.com/api/vice/readme/tour-mobile.svg">
-    <img src="https://saverift.com/api/vice/readme/tour-desktop.svg" width="100%" alt="Two sample saves on desktop and phone, from the lockscreen through ViceNet, Garage and Finances. Open the full screenshot gallery.">
+    <source media="print" srcset="https://vice.exchange/api/vice/readme/tour-desktop-still.svg">
+    <source media="(max-width: 680px)" srcset="https://vice.exchange/api/vice/readme/tour-mobile.svg">
+    <img src="https://vice.exchange/api/vice/readme/tour-desktop.svg" width="100%" alt="Two sample saves on desktop and phone, from the lockscreen through ViceNet, Garage and Finances. Open the full screenshot gallery.">
   </picture></a><br>
   <sub>Choose a tile to open that screen or <a href="Docs/tour.md">view all 12 still screenshots</a>. Both devices use sample saves.</sub>
 </p>
@@ -44,8 +44,10 @@ Find a ride at **Port Leonida Exchange**, give it a custom plate and top up Luci
 | Start here | What you need |
 | --- | --- |
 | **Xbox X\|S** | Choose **Xbox**, sign in with Microsoft and select a story save from the cloud. |
-| **PS5** | Sign in with PlayStation and run **SaveRift Bridge** on a Windows PC on the same network as your PS5. Choose **Load from PS5** or reopen a stored copy under **Previous saves**. ViceExchange uses [GarlicSaves](https://garlicsaves.com/) for file conversion. |
+| **PS5** | At [vice.exchange](https://vice.exchange/), sign in with PlayStation and open **Stored saves** to edit a copy on your phone or computer. |
 | **Manual import** | Open a decoded Xbox or PS5 ZIP up to 32 MB. Keep the matching original for the return transfer. |
+
+To copy a save from your PS5, run **SaveRift Bridge** on a Windows PC on the same network as your console. Open [saverift.com/vice2](https://saverift.com/vice2), sign in with the same linked account and choose **PlayStation → Load from PS5**. The transfer uses [GarlicSaves](https://garlicsaves.com/) for file conversion.
 
 > [!IMPORTANT]
 > Keep a backup before you send. A PS5 transfer can replace **all GTA VI saves for the selected player**. On Xbox, choose an empty slot when available to keep your original.
@@ -54,14 +56,18 @@ Find a ride at **Port Leonida Exchange**, give it a custom plate and top up Luci
 
 Expand **Your changes** to check the edits and destination. If you imported a ZIP, connect the destination account and provide the matching original when prompted.
 
-- **Xbox** — Quit GTA VI, including Quick Resume, and let cloud sync finish. Check the destination slot, confirm **Send to Xbox** and wait for cloud verification.
-- **PS5** — Return to the PS5 home screen. Choose **Send to PS5** on your PC and follow the Data Transfer prompts.
+**Xbox** — Quit GTA VI, including Quick Resume, and let cloud sync finish. Check the destination slot, confirm **Send to Xbox** and wait for cloud verification.
+
+**PS5** — Finish the transfer on a Windows PC.
+
+1. At [vice.exchange](https://vice.exchange/), choose **Continue on PC → Save edited copy**.
+2. Run **SaveRift Bridge** and open [saverift.com/vice2](https://saverift.com/vice2) with the same linked account.
+3. Choose **PlayStation → Continue from phone**, even if you edited on a computer. Review the copy against the original.
+4. Return to the PS5 home screen, choose **Send to PS5** on your PC and follow the Data Transfer prompts.
 
 ### On your phone
 
-Open the [App Store](https://saverift.com/vice2#app-store) in ViceExchange. For iPhone, open the link in Safari and choose **Share → Add to Home Screen**. On Android, use Chrome’s **Install app** or **Add to Home screen**. The Google Play link is for enrolled testers. The interface is in English.
-
-For a PS5 edit, choose **Continue on PC → Save edited copy** on your phone. Sign in to the same account on the Windows PC, then choose **PlayStation → Continue from phone** to finish the transfer.
+Open the [App Store](https://vice.exchange/#app-store) in ViceExchange. For iPhone, open the link in Safari and choose **Share → Add to Home Screen**. On Android, use Chrome’s **Install app** or **Add to Home screen**. The Google Play link is for enrolled testers. The interface is in English.
 
 ## Around Leonida
 
@@ -115,7 +121,7 @@ Open **Save Vault** to change saves or start a manual import. If you have a draf
 </details>
 
 > [!NOTE]
-> Available edits depend on the platform and save. Open **Guide** to check a feature’s status. You can explore previews with sample saves before signing in.
+> Available edits depend on the platform and save. Open **Guide** to check a feature’s status or [try a sample save](https://vice.exchange/?demo=1) before signing in.
 
 ## Troubleshooting
 
@@ -129,7 +135,9 @@ Close GTA VI completely, let Xbox sync and refresh the save list. Compare the ga
 <details>
 <summary><strong>My PS5 or a previous copy is missing</strong></summary>
 
-Check that SaveRift Bridge is running on the Windows PC and that both devices are on the same network. Verify PlayStation sign-in on the console, return to its home screen and select **Find my PS5**. Check **Previous saves** on the computer that received the copy.
+At [vice.exchange](https://vice.exchange/), check your linked PlayStation account and choose **Refresh stored saves**. For a copy held on your PC, open [saverift.com/vice2](https://saverift.com/vice2) on that computer and check **Previous saves**.
+
+If the console is missing, check that SaveRift Bridge is running on the Windows PC and that both devices are on the same network. Verify PlayStation sign-in on the console, return to its home screen and select **Find my PS5** on your PC.
 
 </details>
 

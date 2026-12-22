@@ -2,7 +2,7 @@
 
 # Explore the Exchange
 
-[Open ViceExchange](https://saverift.com/vice2) · [Back to the README](../README.md)
+[Open ViceExchange](https://vice.exchange/) · [Try a sample save](https://vice.exchange/?demo=1) · [Back to the README](../README.md)
 
 [Lockscreen](#lockscreen) · [Home](#home) · [All apps](#all-apps) · [ViceNet](#vicenet) · [Garage](#garage) · [Finances](#finances)
 
@@ -15,11 +15,11 @@ These screenshots use two sample saves. The desktop shows **Race Against Yago** 
 Start with PlayStation or Xbox. The chapter, mission and game-reported time help you pick the right save after signing in.
 
 <p align="center">
-  <a href="https://saverift.com/api/vice/readme/desktop-lock.svg"><img src="https://saverift.com/api/vice/readme/desktop-lock.svg" width="76%" alt="Lock screen with console choices on desktop"></a>
-  <a href="https://saverift.com/api/vice/readme/phone-lock.svg"><img src="https://saverift.com/api/vice/readme/phone-lock.svg" width="22%" alt="Lock screen with console choices on mobile"></a>
+  <a href="https://vice.exchange/api/vice/readme/desktop-lock.svg"><img src="https://vice.exchange/api/vice/readme/desktop-lock.svg" width="76%" alt="Lock screen with console choices on desktop"></a>
+  <a href="https://vice.exchange/api/vice/readme/phone-lock.svg"><img src="https://vice.exchange/api/vice/readme/phone-lock.svg" width="22%" alt="Lock screen with console choices on mobile"></a>
 </p>
 
-[Desktop](https://saverift.com/api/vice/readme/desktop-lock.svg) · [Mobile](https://saverift.com/api/vice/readme/phone-lock.svg)
+[Desktop](https://vice.exchange/api/vice/readme/desktop-lock.svg) · [Mobile](https://vice.exchange/api/vice/readme/phone-lock.svg)
 
 <a name="home-screen"></a>
 
@@ -28,11 +28,11 @@ Start with PlayStation or Xbox. The chapter, mission and game-reported time help
 Check your progress and total funds at a glance. Hold an icon to rearrange your shortcuts. On mobile, swipe up between icons to open All apps.
 
 <p align="center">
-  <a href="https://saverift.com/api/vice/readme/desktop-home.svg"><img src="https://saverift.com/api/vice/readme/desktop-home.svg" width="76%" alt="Home screen with app shortcuts, story progress and total funds on desktop"></a>
-  <a href="https://saverift.com/api/vice/readme/phone-home.svg"><img src="https://saverift.com/api/vice/readme/phone-home.svg" width="22%" alt="Home screen with app shortcuts, story progress and total funds on mobile"></a>
+  <a href="https://vice.exchange/api/vice/readme/desktop-home.svg"><img src="https://vice.exchange/api/vice/readme/desktop-home.svg" width="76%" alt="Home screen with app shortcuts, story progress and total funds on desktop"></a>
+  <a href="https://vice.exchange/api/vice/readme/phone-home.svg"><img src="https://vice.exchange/api/vice/readme/phone-home.svg" width="22%" alt="Home screen with app shortcuts, story progress and total funds on mobile"></a>
 </p>
 
-[Desktop](https://saverift.com/api/vice/readme/desktop-home.svg) · [Mobile](https://saverift.com/api/vice/readme/phone-home.svg)
+[Desktop](https://vice.exchange/api/vice/readme/desktop-home.svg) · [Mobile](https://vice.exchange/api/vice/readme/phone-home.svg)
 
 ## All apps
 
@@ -82,4 +82,4 @@ Open **Night Deposit** to compare the current balance with your proposed amount 
 
 ---
 
-[Open a save](https://saverift.com/vice2) · [Install an app](../README.md#install-an-app) · [Build your first app](../README.md#run-the-playground)
+[Open a save](https://vice.exchange/) · [Install an app](../README.md#install-an-app) · [Build your first app](../README.md#run-the-playground)

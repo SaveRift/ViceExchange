@@ -16,7 +16,7 @@ export function showcase(){
     #clock-toggle:focus-visible{outline:2px solid #fff}
     .player[data-paused] .vex-banner *{animation-play-state:paused!important}
   </style>
-  <div class="player"><a href="https://saverift.com/vice2" id="showcase" aria-label="Open ViceExchange"></a><button id="clock-toggle" type="button" title="Pause animation" aria-label="Pause animation">Ⅱ</button></div>
+  <div class="player"><a href="https://vice.exchange/" id="showcase" aria-label="Open ViceExchange"></a><button id="clock-toggle" type="button" title="Pause animation" aria-label="Pause animation">Ⅱ</button></div>
   ${artwork.join('\n')}
   <script>
     const banner=document.getElementById('showcase');
